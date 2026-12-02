@@ -4,7 +4,7 @@ An end-to-end **data engineering** project that analyzes **irrigation water use 
 
 > DEPI – AI, Data Science and Microsoft Engineering Track · Final Project · Team 24
 
-![AquaAgri Egypt – Project Infographic](docs/AquaAgri_Infographic.png)
+![AquaAgri Egypt – Project Infographic](docs/Team24_AquaAgri_Infographic.png)
 
 ---
 
