@@ -41,7 +41,6 @@ This project brings those sources into one pipeline and answers questions such a
 |--------|-------------|
 | **FAOSTAT** | Crop production data (`Production_Crops_Livestock_E_All_Data_(Normalized).csv`) |
 | **CAPMAS** | Annual Bulletin of Irrigation and Water Resources Statistics (2019) |
-| **Climate data** | `<add the climate source here>` |
 
 ---
 
