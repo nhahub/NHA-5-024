@@ -37,11 +37,11 @@ This project brings those sources into one pipeline and answers questions such a
 
 ## 📂 Data Sources
 
-| Source | Description |
-|--------|-------------|
-| **FAOSTAT** | Crop production data (`Production_Crops_Livestock_E_All_Data_(Normalized).csv`) |
-| **CAPMAS** | Annual Bulletin of Irrigation and Water Resources Statistics (2019) |
-
+| Source | Dataset | Origin |
+|---|---|---|
+| FAOSTAT | `Production_Crops_Livestock_E_All_Data_(Normalized).csv` | Official FAOSTAT website, Crops and livestock products domain |
+| CAPMAS | Annual Bulletin of Irrigation and Water Resources Statistics (PDFs, 2016 to 2020) | Official CAPMAS Egypt website |
+| Climate and Kaggle | Temperature and precipitation datasets; water usage and crop datasets | Kaggle and open climate data portals |
 ---
 
 ## 🔄 ADF Pipelines
