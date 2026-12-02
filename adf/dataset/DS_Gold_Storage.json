@@ -1,0 +1,31 @@
+{
+	"name": "DS_Gold_Storage",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_AquaAgri_Storage",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "*.parquet",
+				"folderPath": "dim_crop",
+				"fileSystem": "gold"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": [
+			{
+				"name": "crop_id",
+				"type": "INT_32"
+			},
+			{
+				"name": "crop_name",
+				"type": "UTF8"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

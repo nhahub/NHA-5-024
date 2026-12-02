@@ -1,0 +1,30 @@
+{
+	"name": "PL_Test_Databricks",
+	"properties": {
+		"activities": [
+			{
+				"name": "Job1",
+				"type": "DatabricksJob",
+				"dependsOn": [],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"jobId": "593594084627888"
+				},
+				"linkedServiceName": {
+					"referenceName": "LS_Databricks_AquaAgri",
+					"type": "LinkedServiceReference"
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-11-16T20:48:00Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}

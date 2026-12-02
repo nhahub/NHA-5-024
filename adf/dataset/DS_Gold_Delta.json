@@ -1,0 +1,20 @@
+{
+	"name": "DS_Gold_Delta",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Databricks_Gold",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureDatabricksDeltaLakeDataset",
+		"typeProperties": {
+			"database": "default ",
+			"table": {
+				"value": "@item()",
+				"type": "Expression"
+			}
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

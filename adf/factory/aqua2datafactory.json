@@ -1,0 +1,16 @@
+{
+	"name": "aqua2datafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "uaenorth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2f05c8cf-e606-44e7-9944-a88489d6a45f",
+		"tenantId": "0bc92751-071a-4e2c-a48b-633206fef374"
+	}
+}
