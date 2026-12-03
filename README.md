@@ -114,7 +114,7 @@ NHA-5-024/
 
 - 📘 [Full documentation](docs/documentation.pdf)
 - 📝 [Project summary](docs/Summary.pdf)
-- 🎤 [Presentation](docs/Presentation.pptx)
+- 🎤 [Presentation](docs/Presentation%20.pptx)
 
 ---
 
