@@ -54,11 +54,6 @@ This project brings those sources into one pipeline and answers questions such a
 
 ![PL_Test_Databricks](Pipelines/PL_Test_Databricks.png)
 
-**3. `PL_Load_Gold_to_Synapse`** – loads the Gold dimensions, facts and KPI tables so they can be served through Synapse.
-
-![PL_Load_Gold_to_Synapse 1](Pipelines/PL_Load_Gold_to_Synapse_1.png)
-![PL_Load_Gold_to_Synapse 2](Pipelines/PL_Load_Gold_to_Synapse_2.png)
-
 ---
 
 ## ⭐ Gold Layer (Star Schema)
