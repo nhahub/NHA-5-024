@@ -1,0 +1,443 @@
+﻿governorate,year,season,source,crop,water_m3
+G.Total,2020,winter,CAPMAS,g_total,12004677.0
+Cairo,2020,winter,CAPMAS,g_total,1136.0
+Alexandria,2020,winter,CAPMAS,g_total,145192.0
+port Said,2020,winter,CAPMAS,g_total,103556.0
+Suez,2020,winter,CAPMAS,g_total,19573.0
+Damietta,2020,winter,CAPMAS,g_total,230490.0
+Dakahlia,2020,winter,CAPMAS,g_total,1216840.0
+Sharkia,2020,winter,CAPMAS,g_total,1334937.0
+Qaliubiya,2020,winter,CAPMAS,g_total,262263.0
+Kafr El Sheikh,2020,winter,CAPMAS,g_total,1108011.0
+Gharbia,2020,winter,CAPMAS,g_total,733845.0
+Monoufia,2020,winter,CAPMAS,g_total,615993.0
+Behaira,2020,winter,CAPMAS,g_total,1441071.0
+Ismailia,2020,winter,CAPMAS,g_total,140676.0
+lower Egypt,2020,winter,CAPMAS,g_total,7353583.0
+Giza,2020,winter,CAPMAS,g_total,271348.0
+Beni Sweif,2020,winter,CAPMAS,g_total,788376.0
+Fayoum,2020,winter,CAPMAS,g_total,828328.0
+Minya,2020,winter,CAPMAS,g_total,2727944.0
+Middle Egypt,2020,winter,CAPMAS,g_total,2727944.0
+Assuit,2020,winter,CAPMAS,g_total,753841.0
+Sohag,2020,winter,CAPMAS,g_total,784436.0
+Qena,2020,winter,CAPMAS,g_total,239002.0
+Luxor,2020,winter,CAPMAS,g_total,84736.0
+Aswan,2020,winter,CAPMAS,g_total,61135.0
+Upper Egypt,2020,winter,CAPMAS,g_total,1923150.0
+G.Total,2020,winter,CAPMAS,vegetables,726459.0
+Cairo,2020,winter,CAPMAS,vegetables,186.0
+Alexandria,2020,winter,CAPMAS,vegetables,41240.0
+port Said,2020,winter,CAPMAS,vegetables,628.0
+Suez,2020,winter,CAPMAS,vegetables,3674.0
+Damietta,2020,winter,CAPMAS,vegetables,19334.0
+Dakahlia,2020,winter,CAPMAS,vegetables,76627.0
+Sharkia,2020,winter,CAPMAS,vegetables,62045.0
+Qaliubiya,2020,winter,CAPMAS,vegetables,20430.0
+Kafr El Sheikh,2020,winter,CAPMAS,vegetables,33559.0
+Gharbia,2020,winter,CAPMAS,vegetables,26065.0
+Monoufia,2020,winter,CAPMAS,vegetables,73658.0
+Behaira,2020,winter,CAPMAS,vegetables,117673.0
+Ismailia,2020,winter,CAPMAS,vegetables,46854.0
+lower Egypt,2020,winter,CAPMAS,vegetables,521973.0
+Giza,2020,winter,CAPMAS,vegetables,77359.0
+Beni Sweif,2020,winter,CAPMAS,vegetables,38788.0
+Fayoum,2020,winter,CAPMAS,vegetables,26723.0
+Minya,2020,winter,CAPMAS,vegetables,16107.0
+Middle Egypt,2020,winter,CAPMAS,vegetables,158977.0
+Assuit,2020,winter,CAPMAS,vegetables,11269.0
+Sohag,2020,winter,CAPMAS,vegetables,22345.0
+Qena,2020,winter,CAPMAS,vegetables,3080.0
+Luxor,2020,winter,CAPMAS,vegetables,5593.0
+Aswan,2020,winter,CAPMAS,vegetables,3222.0
+Upper Egypt,2020,winter,CAPMAS,vegetables,45509.0
+G.Total,2020,winter,CAPMAS,others,562.0
+Cairo,2020,winter,CAPMAS,others,52.0
+Alexandria,2020,winter,CAPMAS,others,0.0
+port Said,2020,winter,CAPMAS,others,0.0
+Suez,2020,winter,CAPMAS,others,31.0
+Damietta,2020,winter,CAPMAS,others,0.0
+Dakahlia,2020,winter,CAPMAS,others,7.0
+Sharkia,2020,winter,CAPMAS,others,0.0
+Qaliubiya,2020,winter,CAPMAS,others,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,others,0.0
+Gharbia,2020,winter,CAPMAS,others,0.0
+Monoufia,2020,winter,CAPMAS,others,0.0
+Behaira,2020,winter,CAPMAS,others,0.0
+Ismailia,2020,winter,CAPMAS,others,0.0
+lower Egypt,2020,winter,CAPMAS,others,90.0
+Giza,2020,winter,CAPMAS,others,472.0
+Beni Sweif,2020,winter,CAPMAS,others,0.0
+Fayoum,2020,winter,CAPMAS,others,0.0
+Minya,2020,winter,CAPMAS,others,0.0
+Middle Egypt,2020,winter,CAPMAS,others,472.0
+Assuit,2020,winter,CAPMAS,others,0.0
+Sohag,2020,winter,CAPMAS,others,0.0
+Qena,2020,winter,CAPMAS,others,0.0
+Luxor,2020,winter,CAPMAS,others,0.0
+Aswan,2020,winter,CAPMAS,others,0.0
+Upper Egypt,2020,winter,CAPMAS,others,0.0
+G.Total,2020,winter,CAPMAS,medical_aromatic,81467.0
+Cairo,2020,winter,CAPMAS,medical_aromatic,0.0
+Alexandria,2020,winter,CAPMAS,medical_aromatic,0.0
+port Said,2020,winter,CAPMAS,medical_aromatic,0.0
+Suez,2020,winter,CAPMAS,medical_aromatic,0.0
+Damietta,2020,winter,CAPMAS,medical_aromatic,13.0
+Dakahlia,2020,winter,CAPMAS,medical_aromatic,746.0
+Sharkia,2020,winter,CAPMAS,medical_aromatic,113.0
+Qaliubiya,2020,winter,CAPMAS,medical_aromatic,369.0
+Kafr El Sheikh,2020,winter,CAPMAS,medical_aromatic,5598.0
+Gharbia,2020,winter,CAPMAS,medical_aromatic,2485.0
+Monoufia,2020,winter,CAPMAS,medical_aromatic,438.0
+Behaira,2020,winter,CAPMAS,medical_aromatic,2236.0
+Ismailia,2020,winter,CAPMAS,medical_aromatic,222.0
+lower Egypt,2020,winter,CAPMAS,medical_aromatic,12220.0
+Giza,2020,winter,CAPMAS,medical_aromatic,1166.0
+Beni Sweif,2020,winter,CAPMAS,medical_aromatic,14301.0
+Fayoum,2020,winter,CAPMAS,medical_aromatic,31827.0
+Minya,2020,winter,CAPMAS,medical_aromatic,16083.0
+Middle Egypt,2020,winter,CAPMAS,medical_aromatic,63377.0
+Assuit,2020,winter,CAPMAS,medical_aromatic,5184.0
+Sohag,2020,winter,CAPMAS,medical_aromatic,0.0
+Qena,2020,winter,CAPMAS,medical_aromatic,686.0
+Luxor,2020,winter,CAPMAS,medical_aromatic,0.0
+Aswan,2020,winter,CAPMAS,medical_aromatic,0.0
+Upper Egypt,2020,winter,CAPMAS,medical_aromatic,5870.0
+G.Total,2020,winter,CAPMAS,garlic,67028.0
+Cairo,2020,winter,CAPMAS,garlic,0.0
+Alexandria,2020,winter,CAPMAS,garlic,4.0
+port Said,2020,winter,CAPMAS,garlic,0.0
+Suez,2020,winter,CAPMAS,garlic,251.0
+Damietta,2020,winter,CAPMAS,garlic,192.0
+Dakahlia,2020,winter,CAPMAS,garlic,1756.0
+Sharkia,2020,winter,CAPMAS,garlic,829.0
+Qaliubiya,2020,winter,CAPMAS,garlic,183.0
+Kafr El Sheikh,2020,winter,CAPMAS,garlic,7.0
+Gharbia,2020,winter,CAPMAS,garlic,266.0
+Monoufia,2020,winter,CAPMAS,garlic,235.0
+Behaira,2020,winter,CAPMAS,garlic,1402.0
+Ismailia,2020,winter,CAPMAS,garlic,24.0
+lower Egypt,2020,winter,CAPMAS,garlic,5149.0
+Giza,2020,winter,CAPMAS,garlic,5706.0
+Beni Sweif,2020,winter,CAPMAS,garlic,36437.0
+Fayoum,2020,winter,CAPMAS,garlic,4183.0
+Minya,2020,winter,CAPMAS,garlic,12002.0
+Middle Egypt,2020,winter,CAPMAS,garlic,58328.0
+Assuit,2020,winter,CAPMAS,garlic,1291.0
+Sohag,2020,winter,CAPMAS,garlic,699.0
+Qena,2020,winter,CAPMAS,garlic,603.0
+Luxor,2020,winter,CAPMAS,garlic,557.0
+Aswan,2020,winter,CAPMAS,garlic,401.0
+Upper Egypt,2020,winter,CAPMAS,garlic,3551.0
+G.Total,2020,winter,CAPMAS,fully_grown_onions,286374.0
+Cairo,2020,winter,CAPMAS,fully_grown_onions,2.0
+Alexandria,2020,winter,CAPMAS,fully_grown_onions,466.0
+port Said,2020,winter,CAPMAS,fully_grown_onions,0.0
+Suez,2020,winter,CAPMAS,fully_grown_onions,1109.0
+Damietta,2020,winter,CAPMAS,fully_grown_onions,3125.0
+Dakahlia,2020,winter,CAPMAS,fully_grown_onions,43875.0
+Sharkia,2020,winter,CAPMAS,fully_grown_onions,26063.0
+Qaliubiya,2020,winter,CAPMAS,fully_grown_onions,23889.0
+Kafr El Sheikh,2020,winter,CAPMAS,fully_grown_onions,3838.0
+Gharbia,2020,winter,CAPMAS,fully_grown_onions,73663.0
+Monoufia,2020,winter,CAPMAS,fully_grown_onions,1773.0
+Behaira,2020,winter,CAPMAS,fully_grown_onions,16686.0
+Ismailia,2020,winter,CAPMAS,fully_grown_onions,400.0
+lower Egypt,2020,winter,CAPMAS,fully_grown_onions,194889.0
+Giza,2020,winter,CAPMAS,fully_grown_onions,3795.0
+Beni Sweif,2020,winter,CAPMAS,fully_grown_onions,21613.0
+Fayoum,2020,winter,CAPMAS,fully_grown_onions,30708.0
+Minya,2020,winter,CAPMAS,fully_grown_onions,3092.0
+Middle Egypt,2020,winter,CAPMAS,fully_grown_onions,59208.0
+Assuit,2020,winter,CAPMAS,fully_grown_onions,6122.0
+Sohag,2020,winter,CAPMAS,fully_grown_onions,21991.0
+Qena,2020,winter,CAPMAS,fully_grown_onions,2355.0
+Luxor,2020,winter,CAPMAS,fully_grown_onions,1110.0
+Aswan,2020,winter,CAPMAS,fully_grown_onions,699.0
+Upper Egypt,2020,winter,CAPMAS,fully_grown_onions,32277.0
+G.Total,2020,winter,CAPMAS,flax,30743.0
+Cairo,2020,winter,CAPMAS,flax,0.0
+Alexandria,2020,winter,CAPMAS,flax,0.0
+port Said,2020,winter,CAPMAS,flax,0.0
+Suez,2020,winter,CAPMAS,flax,0.0
+Damietta,2020,winter,CAPMAS,flax,1921.0
+Dakahlia,2020,winter,CAPMAS,flax,12059.0
+Sharkia,2020,winter,CAPMAS,flax,2208.0
+Qaliubiya,2020,winter,CAPMAS,flax,8.0
+Kafr El Sheikh,2020,winter,CAPMAS,flax,6159.0
+Gharbia,2020,winter,CAPMAS,flax,5667.0
+Monoufia,2020,winter,CAPMAS,flax,147.0
+Behaira,2020,winter,CAPMAS,flax,2574.0
+Ismailia,2020,winter,CAPMAS,flax,0.0
+lower Egypt,2020,winter,CAPMAS,flax,30743.0
+Giza,2020,winter,CAPMAS,flax,0.0
+Beni Sweif,2020,winter,CAPMAS,flax,0.0
+Fayoum,2020,winter,CAPMAS,flax,0.0
+Minya,2020,winter,CAPMAS,flax,0.0
+Middle Egypt,2020,winter,CAPMAS,flax,0.0
+Assuit,2020,winter,CAPMAS,flax,0.0
+Sohag,2020,winter,CAPMAS,flax,0.0
+Qena,2020,winter,CAPMAS,flax,0.0
+Luxor,2020,winter,CAPMAS,flax,0.0
+Aswan,2020,winter,CAPMAS,flax,0.0
+Upper Egypt,2020,winter,CAPMAS,flax,0.0
+G.Total,2020,winter,CAPMAS,alfalfa_forestation,276973.0
+Cairo,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Alexandria,2020,winter,CAPMAS,alfalfa_forestation,2539.0
+port Said,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Suez,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Damietta,2020,winter,CAPMAS,alfalfa_forestation,6866.0
+Dakahlia,2020,winter,CAPMAS,alfalfa_forestation,30557.0
+Sharkia,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Qaliubiya,2020,winter,CAPMAS,alfalfa_forestation,20845.0
+Kafr El Sheikh,2020,winter,CAPMAS,alfalfa_forestation,44291.0
+Gharbia,2020,winter,CAPMAS,alfalfa_forestation,15278.0
+Monoufia,2020,winter,CAPMAS,alfalfa_forestation,4293.0
+Behaira,2020,winter,CAPMAS,alfalfa_forestation,114084.0
+Ismailia,2020,winter,CAPMAS,alfalfa_forestation,5922.0
+lower Egypt,2020,winter,CAPMAS,alfalfa_forestation,244675.0
+Giza,2020,winter,CAPMAS,alfalfa_forestation,12953.0
+Beni Sweif,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Fayoum,2020,winter,CAPMAS,alfalfa_forestation,8688.0
+Minya,2020,winter,CAPMAS,alfalfa_forestation,118.0
+Middle Egypt,2020,winter,CAPMAS,alfalfa_forestation,21759.0
+Assuit,2020,winter,CAPMAS,alfalfa_forestation,4103.0
+Sohag,2020,winter,CAPMAS,alfalfa_forestation,6436.0
+Qena,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Luxor,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Aswan,2020,winter,CAPMAS,alfalfa_forestation,0.0
+Upper Egypt,2020,winter,CAPMAS,alfalfa_forestation,10539.0
+G.Total,2020,winter,CAPMAS,alfalfa_sustained,3754367.0
+Cairo,2020,winter,CAPMAS,alfalfa_sustained,857.0
+Alexandria,2020,winter,CAPMAS,alfalfa_sustained,16123.0
+port Said,2020,winter,CAPMAS,alfalfa_sustained,29205.0
+Suez,2020,winter,CAPMAS,alfalfa_sustained,5387.0
+Damietta,2020,winter,CAPMAS,alfalfa_sustained,136439.0
+Dakahlia,2020,winter,CAPMAS,alfalfa_sustained,457075.0
+Sharkia,2020,winter,CAPMAS,alfalfa_sustained,389391.0
+Qaliubiya,2020,winter,CAPMAS,alfalfa_sustained,99205.0
+Kafr El Sheikh,2020,winter,CAPMAS,alfalfa_sustained,286529.0
+Gharbia,2020,winter,CAPMAS,alfalfa_sustained,308725.0
+Monoufia,2020,winter,CAPMAS,alfalfa_sustained,281859.0
+Behaira,2020,winter,CAPMAS,alfalfa_sustained,396640.0
+Ismailia,2020,winter,CAPMAS,alfalfa_sustained,31971.0
+lower Egypt,2020,winter,CAPMAS,alfalfa_sustained,2439406.0
+Giza,2020,winter,CAPMAS,alfalfa_sustained,94158.0
+Beni Sweif,2020,winter,CAPMAS,alfalfa_sustained,306586.0
+Fayoum,2020,winter,CAPMAS,alfalfa_sustained,188581.0
+Minya,2020,winter,CAPMAS,alfalfa_sustained,254247.0
+Middle Egypt,2020,winter,CAPMAS,alfalfa_sustained,843572.0
+Assuit,2020,winter,CAPMAS,alfalfa_sustained,150556.0
+Sohag,2020,winter,CAPMAS,alfalfa_sustained,240697.0
+Qena,2020,winter,CAPMAS,alfalfa_sustained,44193.0
+Luxor,2020,winter,CAPMAS,alfalfa_sustained,24737.0
+Aswan,2020,winter,CAPMAS,alfalfa_sustained,11206.0
+Upper Egypt,2020,winter,CAPMAS,alfalfa_sustained,471389.0
+G.Total,2020,winter,CAPMAS,sugar_beet,982709.0
+Cairo,2020,winter,CAPMAS,sugar_beet,0.0
+Alexandria,2020,winter,CAPMAS,sugar_beet,13319.0
+port Said,2020,winter,CAPMAS,sugar_beet,47316.0
+Suez,2020,winter,CAPMAS,sugar_beet,0.0
+Damietta,2020,winter,CAPMAS,sugar_beet,10203.0
+Dakahlia,2020,winter,CAPMAS,sugar_beet,120179.0
+Sharkia,2020,winter,CAPMAS,sugar_beet,94767.0
+Qaliubiya,2020,winter,CAPMAS,sugar_beet,760.0
+Kafr El Sheikh,2020,winter,CAPMAS,sugar_beet,308067.0
+Gharbia,2020,winter,CAPMAS,sugar_beet,29167.0
+Monoufia,2020,winter,CAPMAS,sugar_beet,4053.0
+Behaira,2020,winter,CAPMAS,sugar_beet,87343.0
+Ismailia,2020,winter,CAPMAS,sugar_beet,654.0
+lower Egypt,2020,winter,CAPMAS,sugar_beet,715828.0
+Giza,2020,winter,CAPMAS,sugar_beet,1319.0
+Beni Sweif,2020,winter,CAPMAS,sugar_beet,99169.0
+Fayoum,2020,winter,CAPMAS,sugar_beet,87159.0
+Minya,2020,winter,CAPMAS,sugar_beet,57170.0
+Middle Egypt,2020,winter,CAPMAS,sugar_beet,244817.0
+Assuit,2020,winter,CAPMAS,sugar_beet,21520.0
+Sohag,2020,winter,CAPMAS,sugar_beet,466.0
+Qena,2020,winter,CAPMAS,sugar_beet,78.0
+Luxor,2020,winter,CAPMAS,sugar_beet,0.0
+Aswan,2020,winter,CAPMAS,sugar_beet,0.0
+Upper Egypt,2020,winter,CAPMAS,sugar_beet,22064.0
+G.Total,2020,winter,CAPMAS,lupine,197.0
+Cairo,2020,winter,CAPMAS,lupine,0.0
+Alexandria,2020,winter,CAPMAS,lupine,0.0
+port Said,2020,winter,CAPMAS,lupine,0.0
+Suez,2020,winter,CAPMAS,lupine,0.0
+Damietta,2020,winter,CAPMAS,lupine,0.0
+Dakahlia,2020,winter,CAPMAS,lupine,0.0
+Sharkia,2020,winter,CAPMAS,lupine,17.0
+Qaliubiya,2020,winter,CAPMAS,lupine,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,lupine,0.0
+Gharbia,2020,winter,CAPMAS,lupine,0.0
+Monoufia,2020,winter,CAPMAS,lupine,0.0
+Behaira,2020,winter,CAPMAS,lupine,0.0
+Ismailia,2020,winter,CAPMAS,lupine,54.0
+lower Egypt,2020,winter,CAPMAS,lupine,71.0
+Giza,2020,winter,CAPMAS,lupine,0.0
+Beni Sweif,2020,winter,CAPMAS,lupine,0.0
+Fayoum,2020,winter,CAPMAS,lupine,0.0
+Minya,2020,winter,CAPMAS,lupine,0.0
+Middle Egypt,2020,winter,CAPMAS,lupine,0.0
+Assuit,2020,winter,CAPMAS,lupine,21.0
+Sohag,2020,winter,CAPMAS,lupine,92.0
+Qena,2020,winter,CAPMAS,lupine,13.0
+Luxor,2020,winter,CAPMAS,lupine,0.0
+Aswan,2020,winter,CAPMAS,lupine,0.0
+Upper Egypt,2020,winter,CAPMAS,lupine,126.0
+G.Total,2020,winter,CAPMAS,chickpeas,2980.0
+Cairo,2020,winter,CAPMAS,chickpeas,0.0
+Alexandria,2020,winter,CAPMAS,chickpeas,0.0
+port Said,2020,winter,CAPMAS,chickpeas,0.0
+Suez,2020,winter,CAPMAS,chickpeas,0.0
+Damietta,2020,winter,CAPMAS,chickpeas,0.0
+Dakahlia,2020,winter,CAPMAS,chickpeas,0.0
+Sharkia,2020,winter,CAPMAS,chickpeas,0.0
+Qaliubiya,2020,winter,CAPMAS,chickpeas,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,chickpeas,0.0
+Gharbia,2020,winter,CAPMAS,chickpeas,0.0
+Monoufia,2020,winter,CAPMAS,chickpeas,0.0
+Behaira,2020,winter,CAPMAS,chickpeas,0.0
+Ismailia,2020,winter,CAPMAS,chickpeas,0.0
+lower Egypt,2020,winter,CAPMAS,chickpeas,0.0
+Giza,2020,winter,CAPMAS,chickpeas,0.0
+Beni Sweif,2020,winter,CAPMAS,chickpeas,299.0
+Fayoum,2020,winter,CAPMAS,chickpeas,0.0
+Minya,2020,winter,CAPMAS,chickpeas,2068.0
+Middle Egypt,2020,winter,CAPMAS,chickpeas,2367.0
+Assuit,2020,winter,CAPMAS,chickpeas,592.0
+Sohag,2020,winter,CAPMAS,chickpeas,0.0
+Qena,2020,winter,CAPMAS,chickpeas,8.0
+Luxor,2020,winter,CAPMAS,chickpeas,13.0
+Aswan,2020,winter,CAPMAS,chickpeas,0.0
+Upper Egypt,2020,winter,CAPMAS,chickpeas,613.0
+G.Total,2020,winter,CAPMAS,fenugreek,6492.0
+Cairo,2020,winter,CAPMAS,fenugreek,0.0
+Alexandria,2020,winter,CAPMAS,fenugreek,0.0
+port Said,2020,winter,CAPMAS,fenugreek,0.0
+Suez,2020,winter,CAPMAS,fenugreek,0.0
+Damietta,2020,winter,CAPMAS,fenugreek,0.0
+Dakahlia,2020,winter,CAPMAS,fenugreek,0.0
+Sharkia,2020,winter,CAPMAS,fenugreek,2.0
+Qaliubiya,2020,winter,CAPMAS,fenugreek,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,fenugreek,0.0
+Gharbia,2020,winter,CAPMAS,fenugreek,0.0
+Monoufia,2020,winter,CAPMAS,fenugreek,0.0
+Behaira,2020,winter,CAPMAS,fenugreek,0.0
+Ismailia,2020,winter,CAPMAS,fenugreek,0.0
+lower Egypt,2020,winter,CAPMAS,fenugreek,2.0
+Giza,2020,winter,CAPMAS,fenugreek,0.0
+Beni Sweif,2020,winter,CAPMAS,fenugreek,268.0
+Fayoum,2020,winter,CAPMAS,fenugreek,0.0
+Minya,2020,winter,CAPMAS,fenugreek,1459.0
+Middle Egypt,2020,winter,CAPMAS,fenugreek,1727.0
+Assuit,2020,winter,CAPMAS,fenugreek,1575.0
+Sohag,2020,winter,CAPMAS,fenugreek,1186.0
+Qena,2020,winter,CAPMAS,fenugreek,1957.0
+Luxor,2020,winter,CAPMAS,fenugreek,45.0
+Aswan,2020,winter,CAPMAS,fenugreek,0.0
+Upper Egypt,2020,winter,CAPMAS,fenugreek,4763.0
+G.Total,2020,winter,CAPMAS,lentils,872.0
+Cairo,2020,winter,CAPMAS,lentils,0.0
+Alexandria,2020,winter,CAPMAS,lentils,0.0
+port Said,2020,winter,CAPMAS,lentils,0.0
+Suez,2020,winter,CAPMAS,lentils,0.0
+Damietta,2020,winter,CAPMAS,lentils,0.0
+Dakahlia,2020,winter,CAPMAS,lentils,556.0
+Sharkia,2020,winter,CAPMAS,lentils,94.0
+Qaliubiya,2020,winter,CAPMAS,lentils,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,lentils,0.0
+Gharbia,2020,winter,CAPMAS,lentils,0.0
+Monoufia,2020,winter,CAPMAS,lentils,0.0
+Behaira,2020,winter,CAPMAS,lentils,0.0
+Ismailia,2020,winter,CAPMAS,lentils,0.0
+lower Egypt,2020,winter,CAPMAS,lentils,650.0
+Giza,2020,winter,CAPMAS,lentils,0.0
+Beni Sweif,2020,winter,CAPMAS,lentils,0.0
+Fayoum,2020,winter,CAPMAS,lentils,0.0
+Minya,2020,winter,CAPMAS,lentils,0.0
+Middle Egypt,2020,winter,CAPMAS,lentils,0.0
+Assuit,2020,winter,CAPMAS,lentils,220.0
+Sohag,2020,winter,CAPMAS,lentils,0.0
+Qena,2020,winter,CAPMAS,lentils,2.0
+Luxor,2020,winter,CAPMAS,lentils,0.0
+Aswan,2020,winter,CAPMAS,lentils,0.0
+Upper Egypt,2020,winter,CAPMAS,lentils,222.0
+G.Total,2020,winter,CAPMAS,fully_grown_beans,83116.0
+Cairo,2020,winter,CAPMAS,fully_grown_beans,0.0
+Alexandria,2020,winter,CAPMAS,fully_grown_beans,1366.0
+port Said,2020,winter,CAPMAS,fully_grown_beans,505.0
+Suez,2020,winter,CAPMAS,fully_grown_beans,217.0
+Damietta,2020,winter,CAPMAS,fully_grown_beans,4056.0
+Dakahlia,2020,winter,CAPMAS,fully_grown_beans,9201.0
+Sharkia,2020,winter,CAPMAS,fully_grown_beans,5462.0
+Qaliubiya,2020,winter,CAPMAS,fully_grown_beans,74.0
+Kafr El Sheikh,2020,winter,CAPMAS,fully_grown_beans,16143.0
+Gharbia,2020,winter,CAPMAS,fully_grown_beans,2352.0
+Monoufia,2020,winter,CAPMAS,fully_grown_beans,217.0
+Behaira,2020,winter,CAPMAS,fully_grown_beans,8996.0
+Ismailia,2020,winter,CAPMAS,fully_grown_beans,878.0
+lower Egypt,2020,winter,CAPMAS,fully_grown_beans,49467.0
+Giza,2020,winter,CAPMAS,fully_grown_beans,1191.0
+Beni Sweif,2020,winter,CAPMAS,fully_grown_beans,626.0
+Fayoum,2020,winter,CAPMAS,fully_grown_beans,2216.0
+Minya,2020,winter,CAPMAS,fully_grown_beans,3129.0
+Middle Egypt,2020,winter,CAPMAS,fully_grown_beans,7162.0
+Assuit,2020,winter,CAPMAS,fully_grown_beans,8375.0
+Sohag,2020,winter,CAPMAS,fully_grown_beans,2431.0
+Qena,2020,winter,CAPMAS,fully_grown_beans,1399.0
+Luxor,2020,winter,CAPMAS,fully_grown_beans,887.0
+Aswan,2020,winter,CAPMAS,fully_grown_beans,13395.0
+Upper Egypt,2020,winter,CAPMAS,fully_grown_beans,26487.0
+G.Total,2020,winter,CAPMAS,barley,14743.0
+Cairo,2020,winter,CAPMAS,barley,0.0
+Alexandria,2020,winter,CAPMAS,barley,1816.0
+port Said,2020,winter,CAPMAS,barley,0.0
+Suez,2020,winter,CAPMAS,barley,449.0
+Damietta,2020,winter,CAPMAS,barley,7.0
+Dakahlia,2020,winter,CAPMAS,barley,17.0
+Sharkia,2020,winter,CAPMAS,barley,3457.0
+Qaliubiya,2020,winter,CAPMAS,barley,0.0
+Kafr El Sheikh,2020,winter,CAPMAS,barley,1411.0
+Gharbia,2020,winter,CAPMAS,barley,0.0
+Monoufia,2020,winter,CAPMAS,barley,3.0
+Behaira,2020,winter,CAPMAS,barley,225.0
+Ismailia,2020,winter,CAPMAS,barley,692.0
+lower Egypt,2020,winter,CAPMAS,barley,8077.0
+Giza,2020,winter,CAPMAS,barley,490.0
+Beni Sweif,2020,winter,CAPMAS,barley,0.0
+Fayoum,2020,winter,CAPMAS,barley,5047.0
+Minya,2020,winter,CAPMAS,barley,486.0
+Middle Egypt,2020,winter,CAPMAS,barley,6023.0
+Assuit,2020,winter,CAPMAS,barley,10.0
+Sohag,2020,winter,CAPMAS,barley,87.0
+Qena,2020,winter,CAPMAS,barley,15.0
+Luxor,2020,winter,CAPMAS,barley,267.0
+Aswan,2020,winter,CAPMAS,barley,264.0
+Upper Egypt,2020,winter,CAPMAS,barley,643.0
+G.Total,2020,winter,CAPMAS,wheat,5689595.0
+Cairo,2020,winter,CAPMAS,wheat,39.0
+Alexandria,2020,winter,CAPMAS,wheat,68319.0
+port Said,2020,winter,CAPMAS,wheat,25902.0
+Suez,2020,winter,CAPMAS,wheat,8455.0
+Damietta,2020,winter,CAPMAS,wheat,48334.0
+Dakahlia,2020,winter,CAPMAS,wheat,464185.0
+Sharkia,2020,winter,CAPMAS,wheat,750489.0
+Qaliubiya,2020,winter,CAPMAS,wheat,96500.0
+Kafr El Sheikh,2020,winter,CAPMAS,wheat,402409.0
+Gharbia,2020,winter,CAPMAS,wheat,270177.0
+Monoufia,2020,winter,CAPMAS,wheat,249317.0
+Behaira,2020,winter,CAPMAS,wheat,693212.0
+Ismailia,2020,winter,CAPMAS,wheat,53005.0
+lower Egypt,2020,winter,CAPMAS,wheat,3130343.0
+Giza,2020,winter,CAPMAS,wheat,72739.0
+Beni Sweif,2020,winter,CAPMAS,wheat,270289.0
+Fayoum,2020,winter,CAPMAS,wheat,443196.0
+Minya,2020,winter,CAPMAS,wheat,473931.0
+Middle Egypt,2020,winter,CAPMAS,wheat,1260155.0
+Assuit,2020,winter,CAPMAS,wheat,543003.0
+Sohag,2020,winter,CAPMAS,wheat,488006.0
+Qena,2020,winter,CAPMAS,wheat,184613.0
+Luxor,2020,winter,CAPMAS,wheat,51527.0
+Aswan,2020,winter,CAPMAS,wheat,31948.0
+Upper Egypt,2020,winter,CAPMAS,wheat,1299097.0

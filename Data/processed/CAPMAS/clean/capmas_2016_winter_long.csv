@@ -1,0 +1,309 @@
+﻿governorate,year,season,source,crop,water_m3
+G.Total,2016,winter,CAPMAS,g.total,12931478.0
+Cairo,2016,winter,CAPMAS,g.total,563.0
+Alexandria,2016,winter,CAPMAS,g.total,111152.0
+Suez,2016,winter,CAPMAS,g.total,14959.0
+Damietta,2016,winter,CAPMAS,g.total,212081.0
+Dakahlia,2016,winter,CAPMAS,g.total,1200284.0
+Sharkia,2016,winter,CAPMAS,g.total,1299750.0
+Qaliubiya,2016,winter,CAPMAS,g.total,250031.0
+Kafr El Sheikh,2016,winter,CAPMAS,g.total,1110358.0
+Gharbia,2016,winter,CAPMAS,g.total,708486.0
+Monoufia,2016,winter,CAPMAS,g.total,662637.0
+Behaira,2016,winter,CAPMAS,g.total,1374720.0
+Ismailia,2016,winter,CAPMAS,g.total,166194.0
+lower Egypt,2016,winter,CAPMAS,g.total,7111215.0
+Giza,2016,winter,CAPMAS,g.total,362722.0
+Beni Sweif,2016,winter,CAPMAS,g.total,745326.0
+Fayoum,2016,winter,CAPMAS,g.total,1143603.0
+Minya,2016,winter,CAPMAS,g.total,1012528.0
+Middle Egypt,2016,winter,CAPMAS,g.total,3264179.0
+Assuit,2016,winter,CAPMAS,g.total,1005727.0
+Sohag,2016,winter,CAPMAS,g.total,1015302.0
+Qena,2016,winter,CAPMAS,g.total,344429.0
+Aswan,2016,winter,CAPMAS,g.total,65260.0
+Luxor,2016,winter,CAPMAS,g.total,125366.0
+Upper Egypt,2016,winter,CAPMAS,g.total,2556084.0
+G.Total,2016,winter,CAPMAS,vegetables,971723.0
+Cairo,2016,winter,CAPMAS,vegetables,362.0
+Alexandria,2016,winter,CAPMAS,vegetables,41013.0
+Suez,2016,winter,CAPMAS,vegetables,7496.0
+Damietta,2016,winter,CAPMAS,vegetables,18481.0
+Dakahlia,2016,winter,CAPMAS,vegetables,83413.0
+Sharkia,2016,winter,CAPMAS,vegetables,121487.0
+Qaliubiya,2016,winter,CAPMAS,vegetables,30554.0
+Kafr El Sheikh,2016,winter,CAPMAS,vegetables,26116.0
+Gharbia,2016,winter,CAPMAS,vegetables,52495.0
+Monoufia,2016,winter,CAPMAS,vegetables,93187.0
+Behaira,2016,winter,CAPMAS,vegetables,140694.0
+Ismailia,2016,winter,CAPMAS,vegetables,70786.0
+lower Egypt,2016,winter,CAPMAS,vegetables,686084.0
+Giza,2016,winter,CAPMAS,vegetables,120418.0
+Beni Sweif,2016,winter,CAPMAS,vegetables,49086.0
+Fayoum,2016,winter,CAPMAS,vegetables,40752.0
+Minya,2016,winter,CAPMAS,vegetables,19409.0
+Middle Egypt,2016,winter,CAPMAS,vegetables,229665.0
+Assuit,2016,winter,CAPMAS,vegetables,13679.0
+Sohag,2016,winter,CAPMAS,vegetables,21858.0
+Qena,2016,winter,CAPMAS,vegetables,8124.0
+Aswan,2016,winter,CAPMAS,vegetables,3789.0
+Luxor,2016,winter,CAPMAS,vegetables,8524.0
+Upper Egypt,2016,winter,CAPMAS,vegetables,55974.0
+G.Total,2016,winter,CAPMAS,others,1199.0
+Cairo,2016,winter,CAPMAS,others,52.0
+Damietta,2016,winter,CAPMAS,others,6.0
+Dakahlia,2016,winter,CAPMAS,others,139.0
+lower Egypt,2016,winter,CAPMAS,others,197.0
+Giza,2016,winter,CAPMAS,others,604.0
+Minya,2016,winter,CAPMAS,others,316.0
+Middle Egypt,2016,winter,CAPMAS,others,920.0
+Luxor,2016,winter,CAPMAS,others,82.0
+Upper Egypt,2016,winter,CAPMAS,others,82.0
+G.Total,2016,winter,CAPMAS,medical_and_aromatic_plants,76173.0
+Dakahlia,2016,winter,CAPMAS,medical_and_aromatic_plants,47.0
+Sharkia,2016,winter,CAPMAS,medical_and_aromatic_plants,242.0
+Qaliubiya,2016,winter,CAPMAS,medical_and_aromatic_plants,297.0
+Kafr El Sheikh,2016,winter,CAPMAS,medical_and_aromatic_plants,2430.0
+Gharbia,2016,winter,CAPMAS,medical_and_aromatic_plants,1679.0
+Monoufia,2016,winter,CAPMAS,medical_and_aromatic_plants,726.0
+Behaira,2016,winter,CAPMAS,medical_and_aromatic_plants,1974.0
+Ismailia,2016,winter,CAPMAS,medical_and_aromatic_plants,17.0
+lower Egypt,2016,winter,CAPMAS,medical_and_aromatic_plants,7412.0
+Giza,2016,winter,CAPMAS,medical_and_aromatic_plants,651.0
+Beni Sweif,2016,winter,CAPMAS,medical_and_aromatic_plants,14835.0
+Fayoum,2016,winter,CAPMAS,medical_and_aromatic_plants,33573.0
+Minya,2016,winter,CAPMAS,medical_and_aromatic_plants,12077.0
+Middle Egypt,2016,winter,CAPMAS,medical_and_aromatic_plants,61136.0
+Assuit,2016,winter,CAPMAS,medical_and_aromatic_plants,5281.0
+Qena,2016,winter,CAPMAS,medical_and_aromatic_plants,1990.0
+Aswan,2016,winter,CAPMAS,medical_and_aromatic_plants,354.0
+Upper Egypt,2016,winter,CAPMAS,medical_and_aromatic_plants,7625.0
+G.Total,2016,winter,CAPMAS,garlic,60998.0
+Damietta,2016,winter,CAPMAS,garlic,151.0
+Dakahlia,2016,winter,CAPMAS,garlic,2798.0
+Sharkia,2016,winter,CAPMAS,garlic,1407.0
+Qaliubiya,2016,winter,CAPMAS,garlic,247.0
+Kafr El Sheikh,2016,winter,CAPMAS,garlic,15.0
+Gharbia,2016,winter,CAPMAS,garlic,599.0
+Monoufia,2016,winter,CAPMAS,garlic,144.0
+Behaira,2016,winter,CAPMAS,garlic,486.0
+Ismailia,2016,winter,CAPMAS,garlic,27.0
+lower Egypt,2016,winter,CAPMAS,garlic,5874.0
+Giza,2016,winter,CAPMAS,garlic,3395.0
+Beni Sweif,2016,winter,CAPMAS,garlic,32973.0
+Fayoum,2016,winter,CAPMAS,garlic,4448.0
+Minya,2016,winter,CAPMAS,garlic,10420.0
+Middle Egypt,2016,winter,CAPMAS,garlic,51236.0
+Assuit,2016,winter,CAPMAS,garlic,1557.0
+Sohag,2016,winter,CAPMAS,garlic,1109.0
+Qena,2016,winter,CAPMAS,garlic,567.0
+Aswan,2016,winter,CAPMAS,garlic,123.0
+Luxor,2016,winter,CAPMAS,garlic,532.0
+Upper Egypt,2016,winter,CAPMAS,garlic,3888.0
+G.Total,2016,winter,CAPMAS,fully_grown_onions,209528.0
+Cairo,2016,winter,CAPMAS,fully_grown_onions,6.0
+Suez,2016,winter,CAPMAS,fully_grown_onions,536.0
+Damietta,2016,winter,CAPMAS,fully_grown_onions,1271.0
+Dakahlia,2016,winter,CAPMAS,fully_grown_onions,33193.0
+Sharkia,2016,winter,CAPMAS,fully_grown_onions,13273.0
+Qaliubiya,2016,winter,CAPMAS,fully_grown_onions,17151.0
+Kafr El Sheikh,2016,winter,CAPMAS,fully_grown_onions,1650.0
+Gharbia,2016,winter,CAPMAS,fully_grown_onions,58758.0
+Monoufia,2016,winter,CAPMAS,fully_grown_onions,1065.0
+Behaira,2016,winter,CAPMAS,fully_grown_onions,14423.0
+Ismailia,2016,winter,CAPMAS,fully_grown_onions,11.0
+lower Egypt,2016,winter,CAPMAS,fully_grown_onions,141337.0
+Giza,2016,winter,CAPMAS,fully_grown_onions,5776.0
+Beni Sweif,2016,winter,CAPMAS,fully_grown_onions,12273.0
+Fayoum,2016,winter,CAPMAS,fully_grown_onions,23320.0
+Minya,2016,winter,CAPMAS,fully_grown_onions,4770.0
+Middle Egypt,2016,winter,CAPMAS,fully_grown_onions,46139.0
+Assuit,2016,winter,CAPMAS,fully_grown_onions,5858.0
+Sohag,2016,winter,CAPMAS,fully_grown_onions,13112.0
+Qena,2016,winter,CAPMAS,fully_grown_onions,1809.0
+Aswan,2016,winter,CAPMAS,fully_grown_onions,590.0
+Luxor,2016,winter,CAPMAS,fully_grown_onions,683.0
+Upper Egypt,2016,winter,CAPMAS,fully_grown_onions,22052.0
+G.Total,2016,winter,CAPMAS,flax,15966.0
+Damietta,2016,winter,CAPMAS,flax,1506.0
+Dakahlia,2016,winter,CAPMAS,flax,5214.0
+Sharkia,2016,winter,CAPMAS,flax,1420.0
+Qaliubiya,2016,winter,CAPMAS,flax,115.0
+Kafr El Sheikh,2016,winter,CAPMAS,flax,1638.0
+Gharbia,2016,winter,CAPMAS,flax,4680.0
+Monoufia,2016,winter,CAPMAS,flax,191.0
+Behaira,2016,winter,CAPMAS,flax,1202.0
+lower Egypt,2016,winter,CAPMAS,flax,15966.0
+G.Total,2016,winter,CAPMAS,alfalfa_forestation,195936.0
+Alexandria,2016,winter,CAPMAS,alfalfa_forestation,2456.0
+Damietta,2016,winter,CAPMAS,alfalfa_forestation,2551.0
+Dakahlia,2016,winter,CAPMAS,alfalfa_forestation,14147.0
+Sharkia,2016,winter,CAPMAS,alfalfa_forestation,12093.0
+Qaliubiya,2016,winter,CAPMAS,alfalfa_forestation,5144.0
+Kafr El Sheikh,2016,winter,CAPMAS,alfalfa_forestation,20659.0
+Gharbia,2016,winter,CAPMAS,alfalfa_forestation,4281.0
+Monoufia,2016,winter,CAPMAS,alfalfa_forestation,18296.0
+Behaira,2016,winter,CAPMAS,alfalfa_forestation,54806.0
+Ismailia,2016,winter,CAPMAS,alfalfa_forestation,2847.0
+lower Egypt,2016,winter,CAPMAS,alfalfa_forestation,137280.0
+Giza,2016,winter,CAPMAS,alfalfa_forestation,9430.0
+Fayoum,2016,winter,CAPMAS,alfalfa_forestation,29146.0
+Middle Egypt,2016,winter,CAPMAS,alfalfa_forestation,38576.0
+Assuit,2016,winter,CAPMAS,alfalfa_forestation,4575.0
+Sohag,2016,winter,CAPMAS,alfalfa_forestation,15505.0
+Upper Egypt,2016,winter,CAPMAS,alfalfa_forestation,20080.0
+G.Total,2016,winter,CAPMAS,sustained,4006673.0
+Alexandria,2016,winter,CAPMAS,sustained,7837.0
+Damietta,2016,winter,CAPMAS,sustained,117793.0
+Dakahlia,2016,winter,CAPMAS,sustained,417026.0
+Sharkia,2016,winter,CAPMAS,sustained,317305.0
+Qaliubiya,2016,winter,CAPMAS,sustained,92288.0
+Kafr El Sheikh,2016,winter,CAPMAS,sustained,260190.0
+Gharbia,2016,winter,CAPMAS,sustained,258651.0
+Monoufia,2016,winter,CAPMAS,sustained,301637.0
+Behaira,2016,winter,CAPMAS,sustained,371404.0
+Ismailia,2016,winter,CAPMAS,sustained,35009.0
+lower Egypt,2016,winter,CAPMAS,sustained,2179140.0
+Giza,2016,winter,CAPMAS,sustained,141495.0
+Beni Sweif,2016,winter,CAPMAS,sustained,209700.0
+Fayoum,2016,winter,CAPMAS,sustained,410100.0
+Minya,2016,winter,CAPMAS,sustained,348423.0
+Middle Egypt,2016,winter,CAPMAS,sustained,1109718.0
+Assuit,2016,winter,CAPMAS,sustained,236557.0
+Sohag,2016,winter,CAPMAS,sustained,347524.0
+Qena,2016,winter,CAPMAS,sustained,75153.0
+Aswan,2016,winter,CAPMAS,sustained,15748.0
+Luxor,2016,winter,CAPMAS,sustained,42833.0
+Upper Egypt,2016,winter,CAPMAS,sustained,717815.0
+G.Total,2016,winter,CAPMAS,sugar_beet,1109127.0
+Alexandria,2016,winter,CAPMAS,sugar_beet,7724.0
+Damietta,2016,winter,CAPMAS,sugar_beet,13034.0
+Dakahlia,2016,winter,CAPMAS,sugar_beet,172955.0
+Sharkia,2016,winter,CAPMAS,sugar_beet,119030.0
+Qaliubiya,2016,winter,CAPMAS,sugar_beet,2046.0
+Kafr El Sheikh,2016,winter,CAPMAS,sugar_beet,342321.0
+Gharbia,2016,winter,CAPMAS,sugar_beet,40971.0
+Monoufia,2016,winter,CAPMAS,sugar_beet,4105.0
+Behaira,2016,winter,CAPMAS,sugar_beet,96538.0
+Ismailia,2016,winter,CAPMAS,sugar_beet,7813.0
+lower Egypt,2016,winter,CAPMAS,sugar_beet,806537.0
+Giza,2016,winter,CAPMAS,sugar_beet,1187.0
+Beni Sweif,2016,winter,CAPMAS,sugar_beet,99786.0
+Fayoum,2016,winter,CAPMAS,sugar_beet,120448.0
+Minya,2016,winter,CAPMAS,sugar_beet,57235.0
+Middle Egypt,2016,winter,CAPMAS,sugar_beet,278656.0
+Assuit,2016,winter,CAPMAS,sugar_beet,23934.0
+Upper Egypt,2016,winter,CAPMAS,sugar_beet,23934.0
+G.Total,2016,winter,CAPMAS,lupine,557.0
+Sharkia,2016,winter,CAPMAS,lupine,172.0
+Ismailia,2016,winter,CAPMAS,lupine,28.0
+lower Egypt,2016,winter,CAPMAS,lupine,200.0
+Beni Sweif,2016,winter,CAPMAS,lupine,3.0
+Middle Egypt,2016,winter,CAPMAS,lupine,3.0
+Assuit,2016,winter,CAPMAS,lupine,200.0
+Sohag,2016,winter,CAPMAS,lupine,122.0
+Qena,2016,winter,CAPMAS,lupine,32.0
+Upper Egypt,2016,winter,CAPMAS,lupine,354.0
+G.Total,2016,winter,CAPMAS,chickpeas,7213.0
+Beni Sweif,2016,winter,CAPMAS,chickpeas,1097.0
+Minya,2016,winter,CAPMAS,chickpeas,3398.0
+Middle Egypt,2016,winter,CAPMAS,chickpeas,4495.0
+Assuit,2016,winter,CAPMAS,chickpeas,2529.0
+Sohag,2016,winter,CAPMAS,chickpeas,22.0
+Qena,2016,winter,CAPMAS,chickpeas,14.0
+Luxor,2016,winter,CAPMAS,chickpeas,153.0
+Upper Egypt,2016,winter,CAPMAS,chickpeas,2718.0
+G.Total,2016,winter,CAPMAS,fenugreek,8835.0
+Sharkia,2016,winter,CAPMAS,fenugreek,30.0
+lower Egypt,2016,winter,CAPMAS,fenugreek,30.0
+Giza,2016,winter,CAPMAS,fenugreek,87.0
+Beni Sweif,2016,winter,CAPMAS,fenugreek,70.0
+Minya,2016,winter,CAPMAS,fenugreek,2203.0
+Middle Egypt,2016,winter,CAPMAS,fenugreek,2360.0
+Assuit,2016,winter,CAPMAS,fenugreek,2818.0
+Sohag,2016,winter,CAPMAS,fenugreek,1423.0
+Qena,2016,winter,CAPMAS,fenugreek,1767.0
+Aswan,2016,winter,CAPMAS,fenugreek,42.0
+Luxor,2016,winter,CAPMAS,fenugreek,395.0
+Upper Egypt,2016,winter,CAPMAS,fenugreek,6445.0
+G.Total,2016,winter,CAPMAS,lentils,1777.0
+Damietta,2016,winter,CAPMAS,lentils,221.0
+Dakahlia,2016,winter,CAPMAS,lentils,852.0
+Sharkia,2016,winter,CAPMAS,lentils,478.0
+lower Egypt,2016,winter,CAPMAS,lentils,1551.0
+Assuit,2016,winter,CAPMAS,lentils,196.0
+Qena,2016,winter,CAPMAS,lentils,30.0
+Upper Egypt,2016,winter,CAPMAS,lentils,226.0
+G.Total,2016,winter,CAPMAS,fully_grown_beans,87209.0
+Alexandria,2016,winter,CAPMAS,fully_grown_beans,5007.0
+Suez,2016,winter,CAPMAS,fully_grown_beans,207.0
+Damietta,2016,winter,CAPMAS,fully_grown_beans,6353.0
+Dakahlia,2016,winter,CAPMAS,fully_grown_beans,10142.0
+Sharkia,2016,winter,CAPMAS,fully_grown_beans,7208.0
+Qaliubiya,2016,winter,CAPMAS,fully_grown_beans,528.0
+Kafr El Sheikh,2016,winter,CAPMAS,fully_grown_beans,18427.0
+Gharbia,2016,winter,CAPMAS,fully_grown_beans,1902.0
+Monoufia,2016,winter,CAPMAS,fully_grown_beans,160.0
+Behaira,2016,winter,CAPMAS,fully_grown_beans,14706.0
+Ismailia,2016,winter,CAPMAS,fully_grown_beans,1154.0
+lower Egypt,2016,winter,CAPMAS,fully_grown_beans,65794.0
+Giza,2016,winter,CAPMAS,fully_grown_beans,1397.0
+Beni Sweif,2016,winter,CAPMAS,fully_grown_beans,332.0
+Fayoum,2016,winter,CAPMAS,fully_grown_beans,1781.0
+Minya,2016,winter,CAPMAS,fully_grown_beans,1173.0
+Middle Egypt,2016,winter,CAPMAS,fully_grown_beans,4683.0
+Assuit,2016,winter,CAPMAS,fully_grown_beans,12772.0
+Sohag,2016,winter,CAPMAS,fully_grown_beans,2243.0
+Qena,2016,winter,CAPMAS,fully_grown_beans,1039.0
+Aswan,2016,winter,CAPMAS,fully_grown_beans,186.0
+Luxor,2016,winter,CAPMAS,fully_grown_beans,492.0
+Upper Egypt,2016,winter,CAPMAS,fully_grown_beans,16732.0
+G.Total,2016,winter,CAPMAS,barley,14898.0
+Cairo,2016,winter,CAPMAS,barley,19.0
+Alexandria,2016,winter,CAPMAS,barley,1139.0
+Suez,2016,winter,CAPMAS,barley,469.0
+Damietta,2016,winter,CAPMAS,barley,31.0
+Dakahlia,2016,winter,CAPMAS,barley,22.0
+Sharkia,2016,winter,CAPMAS,barley,3830.0
+Qaliubiya,2016,winter,CAPMAS,barley,4.0
+Kafr El Sheikh,2016,winter,CAPMAS,barley,1335.0
+Gharbia,2016,winter,CAPMAS,barley,44.0
+Behaira,2016,winter,CAPMAS,barley,913.0
+Ismailia,2016,winter,CAPMAS,barley,1051.0
+lower Egypt,2016,winter,CAPMAS,barley,8857.0
+Giza,2016,winter,CAPMAS,barley,682.0
+Beni Sweif,2016,winter,CAPMAS,barley,8.0
+Fayoum,2016,winter,CAPMAS,barley,4401.0
+Minya,2016,winter,CAPMAS,barley,164.0
+Middle Egypt,2016,winter,CAPMAS,barley,5255.0
+Assuit,2016,winter,CAPMAS,barley,55.0
+Sohag,2016,winter,CAPMAS,barley,128.0
+Qena,2016,winter,CAPMAS,barley,150.0
+Aswan,2016,winter,CAPMAS,barley,229.0
+Luxor,2016,winter,CAPMAS,barley,224.0
+Upper Egypt,2016,winter,CAPMAS,barley,786.0
+G.Total,2016,winter,CAPMAS,wheat,6163666.0
+Cairo,2016,winter,CAPMAS,wheat,124.0
+Alexandria,2016,winter,CAPMAS,wheat,45976.0
+Suez,2016,winter,CAPMAS,wheat,6251.0
+Damietta,2016,winter,CAPMAS,wheat,50683.0
+Dakahlia,2016,winter,CAPMAS,wheat,460336.0
+Sharkia,2016,winter,CAPMAS,wheat,701775.0
+Qaliubiya,2016,winter,CAPMAS,wheat,101657.0
+Kafr El Sheikh,2016,winter,CAPMAS,wheat,435577.0
+Gharbia,2016,winter,CAPMAS,wheat,284426.0
+Monoufia,2016,winter,CAPMAS,wheat,243126.0
+Behaira,2016,winter,CAPMAS,wheat,677574.0
+Ismailia,2016,winter,CAPMAS,wheat,47451.0
+lower Egypt,2016,winter,CAPMAS,wheat,3054956.0
+Giza,2016,winter,CAPMAS,wheat,77600.0
+Beni Sweif,2016,winter,CAPMAS,wheat,325163.0
+Fayoum,2016,winter,CAPMAS,wheat,475634.0
+Minya,2016,winter,CAPMAS,wheat,552940.0
+Middle Egypt,2016,winter,CAPMAS,wheat,1431337.0
+Assuit,2016,winter,CAPMAS,wheat,695716.0
+Sohag,2016,winter,CAPMAS,wheat,612256.0
+Qena,2016,winter,CAPMAS,wheat,253754.0
+Aswan,2016,winter,CAPMAS,wheat,44199.0
+Luxor,2016,winter,CAPMAS,wheat,71448.0
+Upper Egypt,2016,winter,CAPMAS,wheat,1677373.0

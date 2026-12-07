@@ -1,0 +1,26 @@
+﻿governorate_ar,governorate_en,maize,sorghum,onions,peanuts,soybean,sesame,sunflower,green_fodder,medical_aromatic,vegetables,total,row_type,year,table_no,season,source,qc
+الإجمالى العام,G.total,584526.0,5041.0,19033.0,8.0,281.0,3483.0,187.0,64942.0,1973.0,290558.0,970032.0,grand_total,2017,10,nile,CAPMAS,ok
+القاهرة,Cairo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,276.0,0.0,197.0,473.0,governorate,2017,10,nile,CAPMAS,ok
+الاسكندرية,Alexandria,3854.0,0.0,0.0,0.0,0.0,0.0,0.0,732.0,0.0,17582.0,22168.0,governorate,2017,10,nile,CAPMAS,ok
+السويس,Suez,1294.0,0.0,0.0,0.0,0.0,0.0,0.0,1899.0,0.0,788.0,3981.0,governorate,2017,10,nile,CAPMAS,ok
+دمياط,Damietta,499.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,499.0,governorate,2017,10,nile,CAPMAS,ok
+الدقهلية,Dakahlia,53376.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,979.0,54355.0,governorate,2017,10,nile,CAPMAS,ok
+الشرقية,Sharkia,23686.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2896.0,26582.0,governorate,2017,10,nile,CAPMAS,ok
+القليوبية,Qalyubia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1205.0,1205.0,governorate,2017,10,nile,CAPMAS,ok
+كفر الشيخ,Kafr El Sheikh,13065.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13065.0,governorate,2017,10,nile,CAPMAS,ok
+الغربية,Gharbia,22076.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3025.0,25101.0,governorate,2017,10,nile,CAPMAS,ok
+المنوفية,Menoufia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,45820.0,45820.0,governorate,2017,10,nile,CAPMAS,ok
+البحيرة,Beheira,148700.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13037.0,161737.0,governorate,2017,10,nile,CAPMAS,ok
+الاسماعيلية,Ismailia,2977.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1058.0,4035.0,governorate,2017,10,nile,CAPMAS,ok
+إجمالى الوجة البحرى,lower Egypt,269527.0,0.0,0.0,0.0,0.0,0.0,0.0,2907.0,0.0,86587.0,359021.0,subtotal,2017,10,nile,CAPMAS,ok
+الجيزة,Giza,60167.0,0.0,0.0,0.0,0.0,760.0,0.0,14648.0,0.0,59197.0,134772.0,governorate,2017,10,nile,CAPMAS,ok
+بنى سويف,Beni Suef,109127.0,4386.0,0.0,8.0,281.0,2723.0,187.0,2634.0,1283.0,2240.0,122869.0,governorate,2017,10,nile,CAPMAS,ok
+الفيوم,Fayoum,99861.0,0.0,0.0,0.0,0.0,0.0,0.0,40083.0,0.0,12737.0,152681.0,governorate,2017,10,nile,CAPMAS,ok
+المنيا,Minya,0.0,0.0,13868.0,0.0,0.0,0.0,0.0,573.0,0.0,114593.0,129034.0,governorate,2017,10,nile,CAPMAS,ok
+إجمالى مصر الوسطى,Middle Egypt,269155.0,4386.0,13868.0,8.0,281.0,3483.0,187.0,57938.0,1283.0,188767.0,539356.0,subtotal,2017,10,nile,CAPMAS,ok
+أسيوط,Assiut,0.0,0.0,5045.0,0.0,0.0,0.0,0.0,0.0,0.0,5696.0,10741.0,governorate,2017,10,nile,CAPMAS,ok
+سوهاج,Sohag,0.0,0.0,120.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,120.0,governorate,2017,10,nile,CAPMAS,ok
+قنا,Qena,15846.0,0.0,0.0,0.0,0.0,0.0,0.0,3083.0,0.0,1014.0,19943.0,governorate,2017,10,nile,CAPMAS,ok
+أسوان,Aswan,11375.0,655.0,0.0,0.0,0.0,0.0,0.0,0.0,120.0,1589.0,13739.0,governorate,2017,10,nile,CAPMAS,ok
+الأقصر,Luxor,18623.0,0.0,0.0,0.0,0.0,0.0,0.0,1014.0,570.0,6905.0,27112.0,governorate,2017,10,nile,CAPMAS,ok
+إجمالى مصر العليا,Upper Egypt,45844.0,655.0,5165.0,0.0,0.0,0.0,0.0,4097.0,690.0,15204.0,71655.0,subtotal,2017,10,nile,CAPMAS,ok

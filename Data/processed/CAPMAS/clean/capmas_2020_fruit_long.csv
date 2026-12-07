@@ -1,0 +1,51 @@
+﻿governorate,year,season,source,crop,water_m3
+Cairo,2020,fruit,CAPMAS,g.total_quantity_3573946,304.0
+Alexandria,2020,fruit,CAPMAS,g.total_quantity_3573946,47159.0
+Port Said,2020,fruit,CAPMAS,g.total_quantity_3573946,0.0
+Suez,2020,fruit,CAPMAS,g.total_quantity_3573946,38200.0
+Damietta,2020,fruit,CAPMAS,g.total_quantity_3573946,54333.0
+Dakahlia,2020,fruit,CAPMAS,g.total_quantity_3573946,78555.0
+Sharkia,2020,fruit,CAPMAS,g.total_quantity_3573946,436574.0
+Qaliubiya,2020,fruit,CAPMAS,g.total_quantity_3573946,238037.0
+,2020,fruit,CAPMAS,g.total_quantity_3573946,33266.0
+Gharbia,2020,fruit,CAPMAS,g.total_quantity_3573946,162370.0
+Monoufia,2020,fruit,CAPMAS,g.total_quantity_3573946,212102.0
+Behaira,2020,fruit,CAPMAS,g.total_quantity_3573946,575820.0
+Ismailia,2020,fruit,CAPMAS,g.total_quantity_3573946,405941.0
+lower Egypt,2020,fruit,CAPMAS,g.total_quantity_3573946,2282661.0
+Giza,2020,fruit,CAPMAS,g.total_quantity_3573946,207745.0
+Beni Sweif,2020,fruit,CAPMAS,g.total_quantity_3573946,99916.0
+Fayoum,2020,fruit,CAPMAS,g.total_quantity_3573946,173783.0
+Minya,2020,fruit,CAPMAS,g.total_quantity_3573946,216895.0
+Middle Egypt,2020,fruit,CAPMAS,g.total_quantity_3573946,698339.0
+Assuit,2020,fruit,CAPMAS,g.total_quantity_3573946,242502.0
+Sohag,2020,fruit,CAPMAS,g.total_quantity_3573946,59077.0
+Qena,2020,fruit,CAPMAS,g.total_quantity_3573946,70950.0
+Luxor,2020,fruit,CAPMAS,g.total_quantity_3573946,177404.0
+Aswan,2020,fruit,CAPMAS,g.total_quantity_3573946,43013.0
+Upper Egypt,2020,fruit,CAPMAS,g.total_quantity_3573946,592946.0
+Cairo,2020,fruit,CAPMAS,area_521715,48.0
+Alexandria,2020,fruit,CAPMAS,area_521715,7591.0
+Port Said,2020,fruit,CAPMAS,area_521715,0.0
+Suez,2020,fruit,CAPMAS,area_521715,6041.0
+Damietta,2020,fruit,CAPMAS,area_521715,8585.0
+Dakahlia,2020,fruit,CAPMAS,area_521715,13241.0
+Sharkia,2020,fruit,CAPMAS,area_521715,69212.0
+Qaliubiya,2020,fruit,CAPMAS,area_521715,37816.0
+,2020,fruit,CAPMAS,area_521715,5307.0
+Gharbia,2020,fruit,CAPMAS,area_521715,26980.0
+Monoufia,2020,fruit,CAPMAS,area_521715,34016.0
+Behaira,2020,fruit,CAPMAS,area_521715,91267.0
+Ismailia,2020,fruit,CAPMAS,area_521715,64191.0
+lower Egypt,2020,fruit,CAPMAS,area_521715,364295.0
+Giza,2020,fruit,CAPMAS,area_521715,26498.0
+Beni Sweif,2020,fruit,CAPMAS,area_521715,12894.0
+Fayoum,2020,fruit,CAPMAS,area_521715,21327.0
+Minya,2020,fruit,CAPMAS,area_521715,29146.0
+Middle Egypt,2020,fruit,CAPMAS,area_521715,89865.0
+Assuit,2020,fruit,CAPMAS,area_521715,29051.0
+Sohag,2020,fruit,CAPMAS,area_521715,6517.0
+Qena,2020,fruit,CAPMAS,area_521715,7798.0
+Luxor,2020,fruit,CAPMAS,area_521715,19454.0
+Aswan,2020,fruit,CAPMAS,area_521715,4735.0
+Upper Egypt,2020,fruit,CAPMAS,area_521715,67555.0

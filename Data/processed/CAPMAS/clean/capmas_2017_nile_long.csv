@@ -1,0 +1,276 @@
+﻿governorate,year,season,source,crop,water_m3
+G.total,2017,nile,CAPMAS,g.total,970032.0
+Cairo,2017,nile,CAPMAS,g.total,473.0
+Alexandria,2017,nile,CAPMAS,g.total,22168.0
+Suez,2017,nile,CAPMAS,g.total,3981.0
+Damietta,2017,nile,CAPMAS,g.total,499.0
+Dakahlia,2017,nile,CAPMAS,g.total,54355.0
+Sharkia,2017,nile,CAPMAS,g.total,26582.0
+Qaliubiya,2017,nile,CAPMAS,g.total,1205.0
+Kafr El Sheikh,2017,nile,CAPMAS,g.total,13065.0
+Gharbia,2017,nile,CAPMAS,g.total,25101.0
+Monoufia,2017,nile,CAPMAS,g.total,45820.0
+Behaira,2017,nile,CAPMAS,g.total,161737.0
+Ismailia,2017,nile,CAPMAS,g.total,4035.0
+lower Egypt,2017,nile,CAPMAS,g.total,359021.0
+Giza,2017,nile,CAPMAS,g.total,134772.0
+Beni Sweif,2017,nile,CAPMAS,g.total,122869.0
+Fayoum,2017,nile,CAPMAS,g.total,152681.0
+Minya,2017,nile,CAPMAS,g.total,129034.0
+Middle Egypt,2017,nile,CAPMAS,g.total,539356.0
+Assuit,2017,nile,CAPMAS,g.total,10741.0
+Sohag,2017,nile,CAPMAS,g.total,120.0
+Qena,2017,nile,CAPMAS,g.total,19943.0
+Aswan,2017,nile,CAPMAS,g.total,13739.0
+Luxor,2017,nile,CAPMAS,g.total,27112.0
+Upper Egypt,2017,nile,CAPMAS,g.total,71655.0
+G.total,2017,nile,CAPMAS,vegetables,290558.0
+Cairo,2017,nile,CAPMAS,vegetables,197.0
+Alexandria,2017,nile,CAPMAS,vegetables,17582.0
+Suez,2017,nile,CAPMAS,vegetables,788.0
+Damietta,2017,nile,CAPMAS,vegetables,0.0
+Dakahlia,2017,nile,CAPMAS,vegetables,979.0
+Sharkia,2017,nile,CAPMAS,vegetables,2896.0
+Qaliubiya,2017,nile,CAPMAS,vegetables,1205.0
+Kafr El Sheikh,2017,nile,CAPMAS,vegetables,0.0
+Gharbia,2017,nile,CAPMAS,vegetables,3025.0
+Monoufia,2017,nile,CAPMAS,vegetables,45820.0
+Behaira,2017,nile,CAPMAS,vegetables,13037.0
+Ismailia,2017,nile,CAPMAS,vegetables,1058.0
+lower Egypt,2017,nile,CAPMAS,vegetables,86587.0
+Giza,2017,nile,CAPMAS,vegetables,59197.0
+Beni Sweif,2017,nile,CAPMAS,vegetables,2240.0
+Fayoum,2017,nile,CAPMAS,vegetables,12737.0
+Minya,2017,nile,CAPMAS,vegetables,114593.0
+Middle Egypt,2017,nile,CAPMAS,vegetables,188767.0
+Assuit,2017,nile,CAPMAS,vegetables,5696.0
+Sohag,2017,nile,CAPMAS,vegetables,0.0
+Qena,2017,nile,CAPMAS,vegetables,1014.0
+Aswan,2017,nile,CAPMAS,vegetables,1589.0
+Luxor,2017,nile,CAPMAS,vegetables,6905.0
+Upper Egypt,2017,nile,CAPMAS,vegetables,15204.0
+G.total,2017,nile,CAPMAS,medical_and_aromatic_plants,1973.0
+Cairo,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Alexandria,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Suez,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Damietta,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Dakahlia,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Sharkia,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Qaliubiya,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Gharbia,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Monoufia,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Behaira,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Ismailia,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+lower Egypt,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Giza,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Beni Sweif,2017,nile,CAPMAS,medical_and_aromatic_plants,1283.0
+Fayoum,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Minya,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Middle Egypt,2017,nile,CAPMAS,medical_and_aromatic_plants,1283.0
+Assuit,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Sohag,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Qena,2017,nile,CAPMAS,medical_and_aromatic_plants,0.0
+Aswan,2017,nile,CAPMAS,medical_and_aromatic_plants,120.0
+Luxor,2017,nile,CAPMAS,medical_and_aromatic_plants,570.0
+Upper Egypt,2017,nile,CAPMAS,medical_and_aromatic_plants,690.0
+G.total,2017,nile,CAPMAS,green_fodder,64942.0
+Cairo,2017,nile,CAPMAS,green_fodder,276.0
+Alexandria,2017,nile,CAPMAS,green_fodder,732.0
+Suez,2017,nile,CAPMAS,green_fodder,1899.0
+Damietta,2017,nile,CAPMAS,green_fodder,0.0
+Dakahlia,2017,nile,CAPMAS,green_fodder,0.0
+Sharkia,2017,nile,CAPMAS,green_fodder,0.0
+Qaliubiya,2017,nile,CAPMAS,green_fodder,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,green_fodder,0.0
+Gharbia,2017,nile,CAPMAS,green_fodder,0.0
+Monoufia,2017,nile,CAPMAS,green_fodder,0.0
+Behaira,2017,nile,CAPMAS,green_fodder,0.0
+Ismailia,2017,nile,CAPMAS,green_fodder,0.0
+lower Egypt,2017,nile,CAPMAS,green_fodder,2907.0
+Giza,2017,nile,CAPMAS,green_fodder,14648.0
+Beni Sweif,2017,nile,CAPMAS,green_fodder,2634.0
+Fayoum,2017,nile,CAPMAS,green_fodder,40083.0
+Minya,2017,nile,CAPMAS,green_fodder,573.0
+Middle Egypt,2017,nile,CAPMAS,green_fodder,57938.0
+Assuit,2017,nile,CAPMAS,green_fodder,0.0
+Sohag,2017,nile,CAPMAS,green_fodder,0.0
+Qena,2017,nile,CAPMAS,green_fodder,3083.0
+Aswan,2017,nile,CAPMAS,green_fodder,0.0
+Luxor,2017,nile,CAPMAS,green_fodder,1014.0
+Upper Egypt,2017,nile,CAPMAS,green_fodder,4097.0
+G.total,2017,nile,CAPMAS,sunflower,187.0
+Cairo,2017,nile,CAPMAS,sunflower,0.0
+Alexandria,2017,nile,CAPMAS,sunflower,0.0
+Suez,2017,nile,CAPMAS,sunflower,0.0
+Damietta,2017,nile,CAPMAS,sunflower,0.0
+Dakahlia,2017,nile,CAPMAS,sunflower,0.0
+Sharkia,2017,nile,CAPMAS,sunflower,0.0
+Qaliubiya,2017,nile,CAPMAS,sunflower,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,sunflower,0.0
+Gharbia,2017,nile,CAPMAS,sunflower,0.0
+Monoufia,2017,nile,CAPMAS,sunflower,0.0
+Behaira,2017,nile,CAPMAS,sunflower,0.0
+Ismailia,2017,nile,CAPMAS,sunflower,0.0
+lower Egypt,2017,nile,CAPMAS,sunflower,0.0
+Giza,2017,nile,CAPMAS,sunflower,0.0
+Beni Sweif,2017,nile,CAPMAS,sunflower,187.0
+Fayoum,2017,nile,CAPMAS,sunflower,0.0
+Minya,2017,nile,CAPMAS,sunflower,0.0
+Middle Egypt,2017,nile,CAPMAS,sunflower,187.0
+Assuit,2017,nile,CAPMAS,sunflower,0.0
+Sohag,2017,nile,CAPMAS,sunflower,0.0
+Qena,2017,nile,CAPMAS,sunflower,0.0
+Aswan,2017,nile,CAPMAS,sunflower,0.0
+Luxor,2017,nile,CAPMAS,sunflower,0.0
+Upper Egypt,2017,nile,CAPMAS,sunflower,0.0
+G.total,2017,nile,CAPMAS,sesame,3483.0
+Cairo,2017,nile,CAPMAS,sesame,0.0
+Alexandria,2017,nile,CAPMAS,sesame,0.0
+Suez,2017,nile,CAPMAS,sesame,0.0
+Damietta,2017,nile,CAPMAS,sesame,0.0
+Dakahlia,2017,nile,CAPMAS,sesame,0.0
+Sharkia,2017,nile,CAPMAS,sesame,0.0
+Qaliubiya,2017,nile,CAPMAS,sesame,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,sesame,0.0
+Gharbia,2017,nile,CAPMAS,sesame,0.0
+Monoufia,2017,nile,CAPMAS,sesame,0.0
+Behaira,2017,nile,CAPMAS,sesame,0.0
+Ismailia,2017,nile,CAPMAS,sesame,0.0
+lower Egypt,2017,nile,CAPMAS,sesame,0.0
+Giza,2017,nile,CAPMAS,sesame,760.0
+Beni Sweif,2017,nile,CAPMAS,sesame,2723.0
+Fayoum,2017,nile,CAPMAS,sesame,0.0
+Minya,2017,nile,CAPMAS,sesame,0.0
+Middle Egypt,2017,nile,CAPMAS,sesame,3483.0
+Assuit,2017,nile,CAPMAS,sesame,0.0
+Sohag,2017,nile,CAPMAS,sesame,0.0
+Qena,2017,nile,CAPMAS,sesame,0.0
+Aswan,2017,nile,CAPMAS,sesame,0.0
+Luxor,2017,nile,CAPMAS,sesame,0.0
+Upper Egypt,2017,nile,CAPMAS,sesame,0.0
+G.total,2017,nile,CAPMAS,soybean,281.0
+Cairo,2017,nile,CAPMAS,soybean,0.0
+Alexandria,2017,nile,CAPMAS,soybean,0.0
+Suez,2017,nile,CAPMAS,soybean,0.0
+Damietta,2017,nile,CAPMAS,soybean,0.0
+Dakahlia,2017,nile,CAPMAS,soybean,0.0
+Sharkia,2017,nile,CAPMAS,soybean,0.0
+Qaliubiya,2017,nile,CAPMAS,soybean,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,soybean,0.0
+Gharbia,2017,nile,CAPMAS,soybean,0.0
+Monoufia,2017,nile,CAPMAS,soybean,0.0
+Behaira,2017,nile,CAPMAS,soybean,0.0
+Ismailia,2017,nile,CAPMAS,soybean,0.0
+lower Egypt,2017,nile,CAPMAS,soybean,0.0
+Giza,2017,nile,CAPMAS,soybean,0.0
+Beni Sweif,2017,nile,CAPMAS,soybean,281.0
+Fayoum,2017,nile,CAPMAS,soybean,0.0
+Minya,2017,nile,CAPMAS,soybean,0.0
+Middle Egypt,2017,nile,CAPMAS,soybean,281.0
+Assuit,2017,nile,CAPMAS,soybean,0.0
+Sohag,2017,nile,CAPMAS,soybean,0.0
+Qena,2017,nile,CAPMAS,soybean,0.0
+Aswan,2017,nile,CAPMAS,soybean,0.0
+Luxor,2017,nile,CAPMAS,soybean,0.0
+Upper Egypt,2017,nile,CAPMAS,soybean,0.0
+G.total,2017,nile,CAPMAS,peanuts,8.0
+Cairo,2017,nile,CAPMAS,peanuts,0.0
+Alexandria,2017,nile,CAPMAS,peanuts,0.0
+Suez,2017,nile,CAPMAS,peanuts,0.0
+Damietta,2017,nile,CAPMAS,peanuts,0.0
+Dakahlia,2017,nile,CAPMAS,peanuts,0.0
+Sharkia,2017,nile,CAPMAS,peanuts,0.0
+Qaliubiya,2017,nile,CAPMAS,peanuts,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,peanuts,0.0
+Gharbia,2017,nile,CAPMAS,peanuts,0.0
+Monoufia,2017,nile,CAPMAS,peanuts,0.0
+Behaira,2017,nile,CAPMAS,peanuts,0.0
+Ismailia,2017,nile,CAPMAS,peanuts,0.0
+lower Egypt,2017,nile,CAPMAS,peanuts,0.0
+Giza,2017,nile,CAPMAS,peanuts,0.0
+Beni Sweif,2017,nile,CAPMAS,peanuts,8.0
+Fayoum,2017,nile,CAPMAS,peanuts,0.0
+Minya,2017,nile,CAPMAS,peanuts,0.0
+Middle Egypt,2017,nile,CAPMAS,peanuts,8.0
+Assuit,2017,nile,CAPMAS,peanuts,0.0
+Sohag,2017,nile,CAPMAS,peanuts,0.0
+Qena,2017,nile,CAPMAS,peanuts,0.0
+Aswan,2017,nile,CAPMAS,peanuts,0.0
+Luxor,2017,nile,CAPMAS,peanuts,0.0
+Upper Egypt,2017,nile,CAPMAS,peanuts,0.0
+G.total,2017,nile,CAPMAS,full_grown_onions,19033.0
+Cairo,2017,nile,CAPMAS,full_grown_onions,0.0
+Alexandria,2017,nile,CAPMAS,full_grown_onions,0.0
+Suez,2017,nile,CAPMAS,full_grown_onions,0.0
+Damietta,2017,nile,CAPMAS,full_grown_onions,0.0
+Dakahlia,2017,nile,CAPMAS,full_grown_onions,0.0
+Sharkia,2017,nile,CAPMAS,full_grown_onions,0.0
+Qaliubiya,2017,nile,CAPMAS,full_grown_onions,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,full_grown_onions,0.0
+Gharbia,2017,nile,CAPMAS,full_grown_onions,0.0
+Monoufia,2017,nile,CAPMAS,full_grown_onions,0.0
+Behaira,2017,nile,CAPMAS,full_grown_onions,0.0
+Ismailia,2017,nile,CAPMAS,full_grown_onions,0.0
+lower Egypt,2017,nile,CAPMAS,full_grown_onions,0.0
+Giza,2017,nile,CAPMAS,full_grown_onions,0.0
+Beni Sweif,2017,nile,CAPMAS,full_grown_onions,0.0
+Fayoum,2017,nile,CAPMAS,full_grown_onions,0.0
+Minya,2017,nile,CAPMAS,full_grown_onions,13868.0
+Middle Egypt,2017,nile,CAPMAS,full_grown_onions,13868.0
+Assuit,2017,nile,CAPMAS,full_grown_onions,5045.0
+Sohag,2017,nile,CAPMAS,full_grown_onions,120.0
+Qena,2017,nile,CAPMAS,full_grown_onions,0.0
+Aswan,2017,nile,CAPMAS,full_grown_onions,0.0
+Luxor,2017,nile,CAPMAS,full_grown_onions,0.0
+Upper Egypt,2017,nile,CAPMAS,full_grown_onions,5165.0
+G.total,2017,nile,CAPMAS,maize,5041.0
+Cairo,2017,nile,CAPMAS,maize,0.0
+Alexandria,2017,nile,CAPMAS,maize,0.0
+Suez,2017,nile,CAPMAS,maize,0.0
+Damietta,2017,nile,CAPMAS,maize,0.0
+Dakahlia,2017,nile,CAPMAS,maize,0.0
+Sharkia,2017,nile,CAPMAS,maize,0.0
+Qaliubiya,2017,nile,CAPMAS,maize,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,maize,0.0
+Gharbia,2017,nile,CAPMAS,maize,0.0
+Monoufia,2017,nile,CAPMAS,maize,0.0
+Behaira,2017,nile,CAPMAS,maize,0.0
+Ismailia,2017,nile,CAPMAS,maize,0.0
+lower Egypt,2017,nile,CAPMAS,maize,0.0
+Giza,2017,nile,CAPMAS,maize,0.0
+Beni Sweif,2017,nile,CAPMAS,maize,4386.0
+Fayoum,2017,nile,CAPMAS,maize,0.0
+Minya,2017,nile,CAPMAS,maize,0.0
+Middle Egypt,2017,nile,CAPMAS,maize,4386.0
+Assuit,2017,nile,CAPMAS,maize,0.0
+Sohag,2017,nile,CAPMAS,maize,0.0
+Qena,2017,nile,CAPMAS,maize,0.0
+Aswan,2017,nile,CAPMAS,maize,655.0
+Luxor,2017,nile,CAPMAS,maize,0.0
+Upper Egypt,2017,nile,CAPMAS,maize,655.0
+G.total,2017,nile,CAPMAS,sorghum,584526.0
+Cairo,2017,nile,CAPMAS,sorghum,0.0
+Alexandria,2017,nile,CAPMAS,sorghum,3854.0
+Suez,2017,nile,CAPMAS,sorghum,1294.0
+Damietta,2017,nile,CAPMAS,sorghum,499.0
+Dakahlia,2017,nile,CAPMAS,sorghum,53376.0
+Sharkia,2017,nile,CAPMAS,sorghum,23686.0
+Qaliubiya,2017,nile,CAPMAS,sorghum,0.0
+Kafr El Sheikh,2017,nile,CAPMAS,sorghum,13065.0
+Gharbia,2017,nile,CAPMAS,sorghum,22076.0
+Monoufia,2017,nile,CAPMAS,sorghum,0.0
+Behaira,2017,nile,CAPMAS,sorghum,148700.0
+Ismailia,2017,nile,CAPMAS,sorghum,2977.0
+lower Egypt,2017,nile,CAPMAS,sorghum,269527.0
+Giza,2017,nile,CAPMAS,sorghum,60167.0
+Beni Sweif,2017,nile,CAPMAS,sorghum,109127.0
+Fayoum,2017,nile,CAPMAS,sorghum,99861.0
+Minya,2017,nile,CAPMAS,sorghum,0.0
+Middle Egypt,2017,nile,CAPMAS,sorghum,269155.0
+Assuit,2017,nile,CAPMAS,sorghum,0.0
+Sohag,2017,nile,CAPMAS,sorghum,0.0
+Qena,2017,nile,CAPMAS,sorghum,15846.0
+Aswan,2017,nile,CAPMAS,sorghum,11375.0
+Luxor,2017,nile,CAPMAS,sorghum,18623.0
+Upper Egypt,2017,nile,CAPMAS,sorghum,45844.0

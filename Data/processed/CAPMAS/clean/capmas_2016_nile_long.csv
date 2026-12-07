@@ -1,0 +1,102 @@
+﻿governorate,year,season,source,crop,water_m3
+Cairo,2016,nile,CAPMAS,g.total_1150741,160.0
+Alexandria,2016,nile,CAPMAS,g.total_1150741,21569.0
+Suez,2016,nile,CAPMAS,g.total_1150741,3971.0
+Damietta,2016,nile,CAPMAS,g.total_1150741,510.0
+Dakahlia,2016,nile,CAPMAS,g.total_1150741,60815.0
+Sharkia,2016,nile,CAPMAS,g.total_1150741,40874.0
+Qaliubiya,2016,nile,CAPMAS,g.total_1150741,3808.0
+Kafr El Sheikh,2016,nile,CAPMAS,g.total_1150741,13384.0
+Gharbia,2016,nile,CAPMAS,g.total_1150741,27598.0
+Monoufia,2016,nile,CAPMAS,g.total_1150741,59933.0
+Behaira,2016,nile,CAPMAS,g.total_1150741,182049.0
+Ismailia,2016,nile,CAPMAS,g.total_1150741,6984.0
+lower Egypt,2016,nile,CAPMAS,g.total_1150741,421655.0
+Giza,2016,nile,CAPMAS,g.total_1150741,149993.0
+Beni Sweif,2016,nile,CAPMAS,g.total_1150741,152809.0
+Fayoum,2016,nile,CAPMAS,g.total_1150741,182784.0
+Minya,2016,nile,CAPMAS,g.total_1150741,149191.0
+Middle Egypt,2016,nile,CAPMAS,g.total_1150741,634777.0
+Assuit,2016,nile,CAPMAS,g.total_1150741,14727.0
+Sohag,2016,nile,CAPMAS,g.total_1150741,618.0
+Qena,2016,nile,CAPMAS,g.total_1150741,25138.0
+Aswan,2016,nile,CAPMAS,g.total_1150741,19856.0
+Luxor,2016,nile,CAPMAS,g.total_1150741,33970.0
+Upper Egypt,2016,nile,CAPMAS,g.total_1150741,94309.0
+Cairo,2016,nile,CAPMAS,vegetables_393801,109.0
+Alexandria,2016,nile,CAPMAS,vegetables_393801,16436.0
+Suez,2016,nile,CAPMAS,vegetables_393801,2163.0
+Dakahlia,2016,nile,CAPMAS,vegetables_393801,6134.0
+Sharkia,2016,nile,CAPMAS,vegetables_393801,14463.0
+Qaliubiya,2016,nile,CAPMAS,vegetables_393801,3808.0
+Gharbia,2016,nile,CAPMAS,vegetables_393801,4981.0
+Monoufia,2016,nile,CAPMAS,vegetables_393801,59933.0
+Behaira,2016,nile,CAPMAS,vegetables_393801,29712.0
+Ismailia,2016,nile,CAPMAS,vegetables_393801,3557.0
+lower Egypt,2016,nile,CAPMAS,vegetables_393801,141296.0
+Giza,2016,nile,CAPMAS,vegetables_393801,69116.0
+Beni Sweif,2016,nile,CAPMAS,vegetables_393801,7596.0
+Fayoum,2016,nile,CAPMAS,vegetables_393801,26716.0
+Minya,2016,nile,CAPMAS,vegetables_393801,126450.0
+Middle Egypt,2016,nile,CAPMAS,vegetables_393801,229878.0
+Assuit,2016,nile,CAPMAS,vegetables_393801,7458.0
+Sohag,2016,nile,CAPMAS,vegetables_393801,448.0
+Qena,2016,nile,CAPMAS,vegetables_393801,1080.0
+Aswan,2016,nile,CAPMAS,vegetables_393801,4240.0
+Luxor,2016,nile,CAPMAS,vegetables_393801,9401.0
+Upper Egypt,2016,nile,CAPMAS,vegetables_393801,22627.0
+Beni Sweif,2016,nile,CAPMAS,medical_and_aromatic_plants_4398,2253.0
+Middle Egypt,2016,nile,CAPMAS,medical_and_aromatic_plants_4398,2253.0
+Aswan,2016,nile,CAPMAS,medical_and_aromatic_plants_4398,1561.0
+Luxor,2016,nile,CAPMAS,medical_and_aromatic_plants_4398,584.0
+Upper Egypt,2016,nile,CAPMAS,medical_and_aromatic_plants_4398,2145.0
+Cairo,2016,nile,CAPMAS,green_fodder_64837,51.0
+Alexandria,2016,nile,CAPMAS,green_fodder_64837,1183.0
+Suez,2016,nile,CAPMAS,green_fodder_64837,481.0
+Sharkia,2016,nile,CAPMAS,green_fodder_64837,2144.0
+Ismailia,2016,nile,CAPMAS,green_fodder_64837,378.0
+lower Egypt,2016,nile,CAPMAS,green_fodder_64837,4237.0
+Giza,2016,nile,CAPMAS,green_fodder_64837,10453.0
+Beni Sweif,2016,nile,CAPMAS,green_fodder_64837,3300.0
+Fayoum,2016,nile,CAPMAS,green_fodder_64837,39180.0
+Minya,2016,nile,CAPMAS,green_fodder_64837,636.0
+Middle Egypt,2016,nile,CAPMAS,green_fodder_64837,53569.0
+Qena,2016,nile,CAPMAS,green_fodder_64837,5386.0
+Luxor,2016,nile,CAPMAS,green_fodder_64837,1645.0
+Upper Egypt,2016,nile,CAPMAS,green_fodder_64837,7031.0
+Beni Sweif,2016,nile,CAPMAS,sunflower_73,73.0
+Middle Egypt,2016,nile,CAPMAS,sunflower_73,73.0
+Beni Sweif,2016,nile,CAPMAS,sesame_5229,5191.0
+Middle Egypt,2016,nile,CAPMAS,sesame_5229,5191.0
+Aswan,2016,nile,CAPMAS,sesame_5229,38.0
+Upper Egypt,2016,nile,CAPMAS,sesame_5229,38.0
+Beni Sweif,2016,nile,CAPMAS,soybean_65,65.0
+Middle Egypt,2016,nile,CAPMAS,soybean_65,65.0
+Minya,2016,nile,CAPMAS,full_grown_onions_29544,22105.0
+Middle Egypt,2016,nile,CAPMAS,full_grown_onions_29544,22105.0
+Assuit,2016,nile,CAPMAS,full_grown_onions_29544,7269.0
+Sohag,2016,nile,CAPMAS,full_grown_onions_29544,170.0
+Upper Egypt,2016,nile,CAPMAS,full_grown_onions_29544,7439.0
+Beni Sweif,2016,nile,CAPMAS,maize_7600,6599.0
+Middle Egypt,2016,nile,CAPMAS,maize_7600,6599.0
+Aswan,2016,nile,CAPMAS,maize_7600,609.0
+Luxor,2016,nile,CAPMAS,maize_7600,392.0
+Upper Egypt,2016,nile,CAPMAS,maize_7600,1001.0
+Alexandria,2016,nile,CAPMAS,sorghum_645194,3950.0
+Suez,2016,nile,CAPMAS,sorghum_645194,1327.0
+Damietta,2016,nile,CAPMAS,sorghum_645194,510.0
+Dakahlia,2016,nile,CAPMAS,sorghum_645194,54681.0
+Sharkia,2016,nile,CAPMAS,sorghum_645194,24267.0
+Kafr El Sheikh,2016,nile,CAPMAS,sorghum_645194,13384.0
+Gharbia,2016,nile,CAPMAS,sorghum_645194,22617.0
+Behaira,2016,nile,CAPMAS,sorghum_645194,152337.0
+Ismailia,2016,nile,CAPMAS,sorghum_645194,3049.0
+lower Egypt,2016,nile,CAPMAS,sorghum_645194,276122.0
+Giza,2016,nile,CAPMAS,sorghum_645194,70424.0
+Beni Sweif,2016,nile,CAPMAS,sorghum_645194,127732.0
+Fayoum,2016,nile,CAPMAS,sorghum_645194,116888.0
+Middle Egypt,2016,nile,CAPMAS,sorghum_645194,315044.0
+Qena,2016,nile,CAPMAS,sorghum_645194,18672.0
+Aswan,2016,nile,CAPMAS,sorghum_645194,13408.0
+Luxor,2016,nile,CAPMAS,sorghum_645194,21948.0
+Upper Egypt,2016,nile,CAPMAS,sorghum_645194,54028.0

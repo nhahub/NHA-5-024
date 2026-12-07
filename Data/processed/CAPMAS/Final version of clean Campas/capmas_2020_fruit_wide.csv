@@ -1,0 +1,27 @@
+﻿governorate_ar,governorate_en,deciduous_feddan,deciduous_water,permanent_feddan,permanent_water,total_feddan,total_water,row_type,year,table_no,season,source,qc
+الإجمالى العام,G.total,81416.0,528271.0,440299.0,3045675.0,521715.0,3573946.0,grand_total,2020,12,fruit,CAPMAS,ok
+القاهرة,Cairo,1.0,6.0,47.0,298.0,48.0,304.0,governorate,2020,12,fruit,CAPMAS,ok
+الأسكندرية,Alexandria,1323.0,7483.0,6268.0,39676.0,7591.0,47159.0,governorate,2020,12,fruit,CAPMAS,ok
+بورسعيد,Port Said,0.0,0.0,0.0,0.0,0.0,0.0,governorate,2020,12,fruit,CAPMAS,ok
+السويس,Suez,58.0,328.0,5983.0,37872.0,6041.0,38200.0,governorate,2020,12,fruit,CAPMAS,ok
+دمياط,Damietta,14.0,79.0,8571.0,54254.0,8585.0,54333.0,governorate,2020,12,fruit,CAPMAS,ok
+الدقهلية,Dakahlia,7804.0,44139.0,5437.0,34416.0,13241.0,78555.0,governorate,2020,12,fruit,CAPMAS,ok
+الشرقية,Sharkia,2282.0,12907.0,66930.0,423667.0,69212.0,436574.0,governorate,2020,12,fruit,CAPMAS,ok
+القليوبية,Qalyubia,1986.0,11233.0,35830.0,226804.0,37816.0,238037.0,governorate,2020,12,fruit,CAPMAS,ok
+كفر الشيخ,,485.0,2743.0,4822.0,30523.0,5307.0,33266.0,governorate,2020,12,fruit,CAPMAS,ok
+الغربية,Gharbia,12483.0,70604.0,14497.0,91766.0,26980.0,162370.0,governorate,2020,12,fruit,CAPMAS,ok
+المنوفية,Menoufia,4777.0,27019.0,29239.0,185083.0,34016.0,212102.0,governorate,2020,12,fruit,CAPMAS,ok
+البحيرة,Beheira,2820.0,15950.0,88447.0,559870.0,91267.0,575820.0,governorate,2020,12,fruit,CAPMAS,ok
+الإسماعيلية,Ismailia,577.0,3264.0,63614.0,402677.0,64191.0,405941.0,governorate,2020,12,fruit,CAPMAS,ok
+إجمالى الوجه البحرى,lower Egypt,34610.0,195755.0,329685.0,2086906.0,364295.0,2282661.0,subtotal,2020,12,fruit,CAPMAS,ok
+الجيزة,Giza,3962.0,22409.0,22536.0,185336.0,26498.0,207745.0,governorate,2020,12,fruit,CAPMAS,ok
+بنى سويف,Beni Suef,5981.0,43063.0,6913.0,56853.0,12894.0,99916.0,governorate,2020,12,fruit,CAPMAS,ok
+الفيوم,Fayoum,1572.0,11318.0,19755.0,162465.0,21327.0,173783.0,governorate,2020,12,fruit,CAPMAS,ok
+المنيا,Minya,22268.0,160330.0,6878.0,56565.0,29146.0,216895.0,governorate,2020,12,fruit,CAPMAS,ok
+إجمالى مصر الوسطى,Middle Egypt,33783.0,237120.0,56082.0,461219.0,89865.0,698339.0,subtotal,2020,12,fruit,CAPMAS,ok
+أسيوط,Assiut,11725.0,84420.0,17326.0,158082.0,29051.0,242502.0,governorate,2020,12,fruit,CAPMAS,ok
+سوهاج,Sohag,575.0,4862.0,5942.0,54215.0,6517.0,59077.0,governorate,2020,12,fruit,CAPMAS,ok
+قنا,Qena,298.0,2520.0,7500.0,68430.0,7798.0,70950.0,governorate,2020,12,fruit,CAPMAS,ok
+الأقصر,Luxor,142.0,2393.0,19312.0,176203.0,19454.0,177404.0,governorate,2020,12,fruit,CAPMAS,ok
+أسوان,Aswan,283.0,1201.0,4452.0,40620.0,4735.0,43013.0,governorate,2020,12,fruit,CAPMAS,ok
+إجمالى مصر العليا,Upper Egypt,13023.0,95396.0,54532.0,497550.0,67555.0,592946.0,subtotal,2020,12,fruit,CAPMAS,ok

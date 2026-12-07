@@ -1,0 +1,51 @@
+﻿governorate,year,season,source,crop,water_m3
+Cairo,2017,fruit,CAPMAS,g.total_quantity_3815091,346.0
+Alexandria,2017,fruit,CAPMAS,g.total_quantity_3815091,44313.0
+Port Said,2017,fruit,CAPMAS,g.total_quantity_3815091,2224.0
+Suez,2017,fruit,CAPMAS,g.total_quantity_3815091,38552.0
+Damietta,2017,fruit,CAPMAS,g.total_quantity_3815091,52759.0
+Dakahlia,2017,fruit,CAPMAS,g.total_quantity_3815091,85432.0
+Sharkia,2017,fruit,CAPMAS,g.total_quantity_3815091,485365.0
+Qaliubiya,2017,fruit,CAPMAS,g.total_quantity_3815091,256800.0
+Kafr El Sheikh,2017,fruit,CAPMAS,g.total_quantity_3815091,34260.0
+Gharbia,2017,fruit,CAPMAS,g.total_quantity_3815091,164209.0
+Monoufia,2017,fruit,CAPMAS,g.total_quantity_3815091,235200.0
+Behaira,2017,fruit,CAPMAS,g.total_quantity_3815091,592984.0
+Ismailia,2017,fruit,CAPMAS,g.total_quantity_3815091,442590.0
+lower Egypt,2017,fruit,CAPMAS,g.total_quantity_3815091,2435034.0
+Giza,2017,fruit,CAPMAS,g.total_quantity_3815091,218966.0
+Beni Sweif,2017,fruit,CAPMAS,g.total_quantity_3815091,106634.0
+Fayoum,2017,fruit,CAPMAS,g.total_quantity_3815091,162378.0
+Minya,2017,fruit,CAPMAS,g.total_quantity_3815091,246791.0
+Middle Egypt,2017,fruit,CAPMAS,g.total_quantity_3815091,734769.0
+Assuit,2017,fruit,CAPMAS,g.total_quantity_3815091,230775.0
+Sohag,2017,fruit,CAPMAS,g.total_quantity_3815091,70168.0
+Qena,2017,fruit,CAPMAS,g.total_quantity_3815091,89322.0
+Aswan,2017,fruit,CAPMAS,g.total_quantity_3815091,208866.0
+Luxor,2017,fruit,CAPMAS,g.total_quantity_3815091,46157.0
+Upper Egypt,2017,fruit,CAPMAS,g.total_quantity_3815091,645288.0
+Cairo,2017,fruit,CAPMAS,area_535899,54.0
+Alexandria,2017,fruit,CAPMAS,area_535899,7024.0
+Port Said,2017,fruit,CAPMAS,area_535899,351.0
+Suez,2017,fruit,CAPMAS,area_535899,5984.0
+Damietta,2017,fruit,CAPMAS,area_535899,8183.0
+Dakahlia,2017,fruit,CAPMAS,area_535899,13995.0
+Sharkia,2017,fruit,CAPMAS,area_535899,75572.0
+Qaliubiya,2017,fruit,CAPMAS,area_535899,39999.0
+Kafr El Sheikh,2017,fruit,CAPMAS,area_535899,5361.0
+Gharbia,2017,fruit,CAPMAS,area_535899,26709.0
+Monoufia,2017,fruit,CAPMAS,area_535899,36995.0
+Behaira,2017,fruit,CAPMAS,area_535899,92369.0
+Ismailia,2017,fruit,CAPMAS,area_535899,68665.0
+lower Egypt,2017,fruit,CAPMAS,area_535899,381261.0
+Giza,2017,fruit,CAPMAS,area_535899,27091.0
+Beni Sweif,2017,fruit,CAPMAS,area_535899,13731.0
+Fayoum,2017,fruit,CAPMAS,area_535899,19953.0
+Minya,2017,fruit,CAPMAS,area_535899,33075.0
+Middle Egypt,2017,fruit,CAPMAS,area_535899,93850.0
+Assuit,2017,fruit,CAPMAS,area_535899,22636.0
+Sohag,2017,fruit,CAPMAS,area_535899,6504.0
+Qena,2017,fruit,CAPMAS,area_535899,8228.0
+Aswan,2017,fruit,CAPMAS,area_535899,19150.0
+Luxor,2017,fruit,CAPMAS,area_535899,4270.0
+Upper Egypt,2017,fruit,CAPMAS,area_535899,60788.0

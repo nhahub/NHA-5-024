@@ -1,0 +1,99 @@
+﻿governorate,year,season,source,crop,water_m3
+Alexandria,2019,total,CAPMAS,aswan_4102645,53569.0
+Port Said,2019,total,CAPMAS,aswan_4102645,2533.0
+Suez,2019,total,CAPMAS,aswan_4102645,43841.0
+Damietta,2019,total,CAPMAS,aswan_4102645,62070.0
+Dakahlia,2019,total,CAPMAS,aswan_4102645,114663.0
+Sharkia,2019,total,CAPMAS,aswan_4102645,500404.0
+Qaliubiya,2019,total,CAPMAS,aswan_4102645,276494.0
+Kafr El Sheikh,2019,total,CAPMAS,aswan_4102645,38168.0
+Gharbia,2019,total,CAPMAS,aswan_4102645,187280.0
+Monoufia,2019,total,CAPMAS,aswan_4102645,260555.0
+Behera,2019,total,CAPMAS,aswan_4102645,663432.0
+Ismailia,2019,total,CAPMAS,aswan_4102645,467981.0
+Total Lower Egypt,2019,total,CAPMAS,aswan_4102645,2671360.0
+Giza,2019,total,CAPMAS,aswan_4102645,212085.0
+Bani Sweif,2019,total,CAPMAS,aswan_4102645,101362.0
+Fayoum,2019,total,CAPMAS,aswan_4102645,168139.0
+Minya,2019,total,CAPMAS,aswan_4102645,242327.0
+Total Middle Egypt,2019,total,CAPMAS,aswan_4102645,723913.0
+Asyut,2019,total,CAPMAS,aswan_4102645,312795.0
+Sohag,2019,total,CAPMAS,aswan_4102645,65972.0
+Qena,2019,total,CAPMAS,aswan_4102645,81976.0
+Aswan,2019,total,CAPMAS,aswan_4102645,147297.0
+Luxor,2019,total,CAPMAS,aswan_4102645,99332.0
+Total Upper Egypt,2019,total,CAPMAS,aswan_4102645,707372.0
+Alexandria,2019,total,CAPMAS,fruits_canals_spouts_3747094,48793.0
+Port Said,2019,total,CAPMAS,fruits_canals_spouts_3747094,2307.0
+Suez,2019,total,CAPMAS,fruits_canals_spouts_3747094,39944.0
+Damietta,2019,total,CAPMAS,fruits_canals_spouts_3747094,56552.0
+Dakahlia,2019,total,CAPMAS,fruits_canals_spouts_3747094,104341.0
+Sharkia,2019,total,CAPMAS,fruits_canals_spouts_3747094,455899.0
+Qaliubiya,2019,total,CAPMAS,fruits_canals_spouts_3747094,251892.0
+Kafr El Sheikh,2019,total,CAPMAS,fruits_canals_spouts_3747094,34770.0
+Gharbia,2019,total,CAPMAS,fruits_canals_spouts_3747094,170478.0
+Monoufia,2019,total,CAPMAS,fruits_canals_spouts_3747094,237332.0
+Behera,2019,total,CAPMAS,fruits_canals_spouts_3747094,604425.0
+Ismailia,2019,total,CAPMAS,fruits_canals_spouts_3747094,426376.0
+Total Lower Egypt,2019,total,CAPMAS,fruits_canals_spouts_3747094,2433446.0
+Giza,2019,total,CAPMAS,fruits_canals_spouts_3747094,198651.0
+Bani Sweif,2019,total,CAPMAS,fruits_canals_spouts_3747094,95145.0
+Fayoum,2019,total,CAPMAS,fruits_canals_spouts_3747094,157408.0
+Minya,2019,total,CAPMAS,fruits_canals_spouts_3747094,227939.0
+Total Middle Egypt,2019,total,CAPMAS,fruits_canals_spouts_3747094,679143.0
+Asyut,2019,total,CAPMAS,fruits_canals_spouts_3747094,281492.0
+Sohag,2019,total,CAPMAS,fruits_canals_spouts_3747094,59076.0
+Qena,2019,total,CAPMAS,fruits_canals_spouts_3747094,73349.0
+Aswan,2019,total,CAPMAS,fruits_canals_spouts_3747094,88859.0
+Luxor,2019,total,CAPMAS,fruits_canals_spouts_3747094,131729.0
+Total Upper Egypt,2019,total,CAPMAS,fruits_canals_spouts_3747094,634505.0
+Cairo,2019,total,CAPMAS,aswan_14382650,402.0
+Alexandria,2019,total,CAPMAS,aswan_14382650,183134.0
+Port Said,2019,total,CAPMAS,aswan_14382650,309548.0
+Suez,2019,total,CAPMAS,aswan_14382650,26534.0
+Damietta,2019,total,CAPMAS,aswan_14382650,252361.0
+Dakahlia,2019,total,CAPMAS,aswan_14382650,1499322.0
+Sharkia,2019,total,CAPMAS,aswan_14382650,1560962.0
+Qaliubiya,2019,total,CAPMAS,aswan_14382650,298490.0
+Kafr El Sheikh,2019,total,CAPMAS,aswan_14382650,1527549.0
+Gharbia,2019,total,CAPMAS,aswan_14382650,866241.0
+Monoufia,2019,total,CAPMAS,aswan_14382650,686872.0
+Behera,2019,total,CAPMAS,aswan_14382650,1738447.0
+Ismailia,2019,total,CAPMAS,aswan_14382650,174087.0
+Total Lower Egypt,2019,total,CAPMAS,aswan_14382650,9123949.0
+Giza,2019,total,CAPMAS,aswan_14382650,342256.0
+Bani Sweif,2019,total,CAPMAS,aswan_14382650,756215.0
+Fayoum,2019,total,CAPMAS,aswan_14382650,1022717.0
+Minya,2019,total,CAPMAS,aswan_14382650,939379.0
+Total Middle Egypt,2019,total,CAPMAS,aswan_14382650,3060567.0
+Asyut,2019,total,CAPMAS,aswan_14382650,891537.0
+Sohag,2019,total,CAPMAS,aswan_14382650,879683.0
+Qena,2019,total,CAPMAS,aswan_14382650,274973.0
+Aswan,2019,total,CAPMAS,aswan_14382650,101375.0
+Luxor,2019,total,CAPMAS,aswan_14382650,50566.0
+Total Upper Egypt,2019,total,CAPMAS,aswan_14382650,2198134.0
+Cairo,2019,total,CAPMAS,winter_canals_spouts_13391862,365.0
+Alexandria,2019,total,CAPMAS,winter_canals_spouts_13391862,168452.0
+Port Said,2019,total,CAPMAS,winter_canals_spouts_13391862,293652.0
+Suez,2019,total,CAPMAS,winter_canals_spouts_13391862,24337.0
+Damietta,2019,total,CAPMAS,winter_canals_spouts_13391862,236331.0
+Dakahlia,2019,total,CAPMAS,winter_canals_spouts_13391862,1399372.0
+Sharkia,2019,total,CAPMAS,winter_canals_spouts_13391862,1447246.0
+Qaliubiya,2019,total,CAPMAS,winter_canals_spouts_13391862,275445.0
+Kafr El Sheikh,2019,total,CAPMAS,winter_canals_spouts_13391862,1436930.0
+Gharbia,2019,total,CAPMAS,winter_canals_spouts_13391862,802489.0
+Monoufia,2019,total,CAPMAS,winter_canals_spouts_13391862,634984.0
+Behera,2019,total,CAPMAS,winter_canals_spouts_13391862,1606202.0
+Ismailia,2019,total,CAPMAS,winter_canals_spouts_13391862,159980.0
+Total Lower Egypt,2019,total,CAPMAS,winter_canals_spouts_13391862,8485785.0
+Giza,2019,total,CAPMAS,winter_canals_spouts_13391862,322106.0
+Bani Sweif,2019,total,CAPMAS,winter_canals_spouts_13391862,709184.0
+Fayoum,2019,total,CAPMAS,winter_canals_spouts_13391862,953257.0
+Minya,2019,total,CAPMAS,winter_canals_spouts_13391862,874485.0
+Total Middle Egypt,2019,total,CAPMAS,winter_canals_spouts_13391862,2859032.0
+Asyut,2019,total,CAPMAS,winter_canals_spouts_13391862,830170.0
+Sohag,2019,total,CAPMAS,winter_canals_spouts_13391862,819246.0
+Qena,2019,total,CAPMAS,winter_canals_spouts_13391862,256117.0
+Aswan,2019,total,CAPMAS,winter_canals_spouts_13391862,47092.0
+Luxor,2019,total,CAPMAS,winter_canals_spouts_13391862,94420.0
+Total Upper Egypt,2019,total,CAPMAS,winter_canals_spouts_13391862,2047045.0

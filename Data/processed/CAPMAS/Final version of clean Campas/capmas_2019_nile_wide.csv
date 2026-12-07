@@ -1,0 +1,23 @@
+﻿governorate_ar,governorate_en,maize,sorghum,onions,sesame,sunflower,medical_aromatic,green_fodder,vegetables,total,row_type,year,table_no,season,source,qc
+الإجمالى العام,G.total,400325.0,3419.0,21153.0,4192.0,391.0,7080.0,16711.0,156018.0,609289.0,grand_total,2019,10,nile,CAPMAS,review
+القاهرة,Cairo,113.0,0.0,0.0,0.0,0.0,0.0,208.0,122.0,443.0,governorate,2019,10,nile,CAPMAS,review
+الاسكندرية,Alexandria,6315.0,0.0,0.0,0.0,0.0,0.0,4449.0,1812.0,12576.0,governorate,2019,10,nile,CAPMAS,review
+السويس,Suez,96.0,0.0,0.0,0.0,0.0,0.0,625.0,201.0,922.0,governorate,2019,10,nile,CAPMAS,review
+دمياط,Damietta,1949.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1949.0,governorate,2019,10,nile,CAPMAS,review
+الدقهلية,Dakahlia,62100.0,0.0,0.0,0.0,0.0,0.0,1582.0,2768.0,66450.0,governorate,2019,10,nile,CAPMAS,review
+الشرقية,Sharkia,2584.0,0.0,0.0,0.0,0.0,0.0,263.0,6625.0,9472.0,governorate,2019,10,nile,CAPMAS,review
+القليوبية,Qalyubia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,191.0,191.0,governorate,2019,10,nile,CAPMAS,review
+الغربية,Gharbia,48722.0,0.0,0.0,0.0,0.0,0.0,0.0,929.0,49651.0,governorate,2019,10,nile,CAPMAS,review
+المنوفية,Menoufia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16249.0,16249.0,governorate,2019,10,nile,CAPMAS,review
+البحيرة,Beheira,27451.0,0.0,0.0,0.0,0.0,0.0,0.0,3082.0,30533.0,governorate,2019,10,nile,CAPMAS,review
+الاسماعيلية,Ismailia,703.0,0.0,0.0,0.0,0.0,0.0,0.0,143.0,846.0,governorate,2019,10,nile,CAPMAS,review
+إجمالى الوجة البحرى,lower Egypt,150033.0,0.0,0.0,0.0,0.0,0.0,7127.0,32122.0,189282.0,subtotal,2019,10,nile,CAPMAS,review
+الجيزة,Giza,30048.0,0.0,0.0,1021.0,0.0,0.0,4586.0,30608.0,66263.0,governorate,2019,10,nile,CAPMAS,review
+بنى سويف,Beni Suef,172167.0,2029.0,0.0,0.0,391.0,5114.0,0.0,3132.0,182833.0,governorate,2019,10,nile,CAPMAS,review
+الفيوم,Fayoum,17361.0,0.0,0.0,3171.0,0.0,0.0,1254.0,17646.0,39432.0,governorate,2019,10,nile,CAPMAS,review
+المنيا,Minya,0.0,0.0,17606.0,0.0,0.0,0.0,0.0,61063.0,78669.0,governorate,2019,10,nile,CAPMAS,review
+إجمالى مصر الوسطى,Middle Egypt,219576.0,2029.0,17606.0,4192.0,391.0,5114.0,5840.0,112449.0,367197.0,subtotal,2019,10,nile,CAPMAS,review
+أسيوط,Assiut,0.0,0.0,3547.0,0.0,0.0,0.0,0.0,3343.0,6890.0,governorate,2019,10,nile,CAPMAS,review
+قنا,Qena,20165.0,0.0,0.0,0.0,0.0,0.0,3538.0,568.0,24271.0,governorate,2019,10,nile,CAPMAS,review
+الأقصر,Luxor,6988.0,1390.0,0.0,0.0,0.0,39.0,206.0,6025.0,14648.0,governorate,2019,10,nile,CAPMAS,review
+إجمالى مصر العليا,Upper Egypt,30716.0,1390.0,3547.0,0.0,0.0,1966.0,3744.0,11447.0,52810.0,subtotal,2019,10,nile,CAPMAS,review

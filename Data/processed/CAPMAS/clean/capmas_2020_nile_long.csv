@@ -1,0 +1,261 @@
+﻿governorate,year,season,source,crop,water_m3
+G.total,2020,nile,CAPMAS,g.total,463266.0
+Cairo,2020,nile,CAPMAS,g.total,0.0
+Alexandria,2020,nile,CAPMAS,g.total,4565.0
+,2020,nile,CAPMAS,g.total,0.0
+Suez,2020,nile,CAPMAS,g.total,1934.0
+Damietta,2020,nile,CAPMAS,g.total,0.0
+Dakahlia,2020,nile,CAPMAS,g.total,84431.0
+Sharkia,2020,nile,CAPMAS,g.total,1387.0
+Qaliubiya,2020,nile,CAPMAS,g.total,115.0
+,2020,nile,CAPMAS,g.total,0.0
+Gharbia,2020,nile,CAPMAS,g.total,5034.0
+Monoufia,2020,nile,CAPMAS,g.total,6183.0
+Behaira,2020,nile,CAPMAS,g.total,24463.0
+Ismailia,2020,nile,CAPMAS,g.total,155.0
+lower Egypt,2020,nile,CAPMAS,g.total,128267.0
+Giza,2020,nile,CAPMAS,g.total,20097.0
+Beni Sweif,2020,nile,CAPMAS,g.total,43843.0
+Fayoum,2020,nile,CAPMAS,g.total,56184.0
+Minya,2020,nile,CAPMAS,g.total,103677.0
+Middle Egypt,2020,nile,CAPMAS,g.total,291156.0
+Assuit,2020,nile,CAPMAS,g.total,7236.0
+,2020,nile,CAPMAS,g.total,0.0
+Qena,2020,nile,CAPMAS,g.total,24677.0
+Luxor,2020,nile,CAPMAS,g.total,11930.0
+Aswan,2020,nile,CAPMAS,g.total,0.0
+Upper Egypt,2020,nile,CAPMAS,g.total,43843.0
+G.total,2020,nile,CAPMAS,vegetables,150295.0
+Cairo,2020,nile,CAPMAS,vegetables,0.0
+Alexandria,2020,nile,CAPMAS,vegetables,1358.0
+,2020,nile,CAPMAS,vegetables,0.0
+Suez,2020,nile,CAPMAS,vegetables,616.0
+Damietta,2020,nile,CAPMAS,vegetables,0.0
+Dakahlia,2020,nile,CAPMAS,vegetables,0.0
+Sharkia,2020,nile,CAPMAS,vegetables,747.0
+Qaliubiya,2020,nile,CAPMAS,vegetables,115.0
+,2020,nile,CAPMAS,vegetables,0.0
+Gharbia,2020,nile,CAPMAS,vegetables,876.0
+Monoufia,2020,nile,CAPMAS,vegetables,6183.0
+Behaira,2020,nile,CAPMAS,vegetables,1906.0
+Ismailia,2020,nile,CAPMAS,vegetables,155.0
+lower Egypt,2020,nile,CAPMAS,vegetables,11956.0
+Giza,2020,nile,CAPMAS,vegetables,18599.0
+Beni Sweif,2020,nile,CAPMAS,vegetables,572.0
+Fayoum,2020,nile,CAPMAS,vegetables,28853.0
+Minya,2020,nile,CAPMAS,vegetables,79203.0
+Middle Egypt,2020,nile,CAPMAS,vegetables,127227.0
+Assuit,2020,nile,CAPMAS,vegetables,3550.0
+,2020,nile,CAPMAS,vegetables,0.0
+Qena,2020,nile,CAPMAS,vegetables,408.0
+Luxor,2020,nile,CAPMAS,vegetables,7154.0
+Aswan,2020,nile,CAPMAS,vegetables,0.0
+Upper Egypt,2020,nile,CAPMAS,vegetables,11112.0
+G.total,2020,nile,CAPMAS,green_fodder,3930.0
+Cairo,2020,nile,CAPMAS,green_fodder,0.0
+Alexandria,2020,nile,CAPMAS,green_fodder,656.0
+,2020,nile,CAPMAS,green_fodder,0.0
+Suez,2020,nile,CAPMAS,green_fodder,122.0
+Damietta,2020,nile,CAPMAS,green_fodder,0.0
+Dakahlia,2020,nile,CAPMAS,green_fodder,0.0
+Sharkia,2020,nile,CAPMAS,green_fodder,0.0
+Qaliubiya,2020,nile,CAPMAS,green_fodder,0.0
+,2020,nile,CAPMAS,green_fodder,0.0
+Gharbia,2020,nile,CAPMAS,green_fodder,0.0
+Monoufia,2020,nile,CAPMAS,green_fodder,0.0
+Behaira,2020,nile,CAPMAS,green_fodder,0.0
+Ismailia,2020,nile,CAPMAS,green_fodder,0.0
+lower Egypt,2020,nile,CAPMAS,green_fodder,778.0
+Giza,2020,nile,CAPMAS,green_fodder,0.0
+Beni Sweif,2020,nile,CAPMAS,green_fodder,0.0
+Fayoum,2020,nile,CAPMAS,green_fodder,0.0
+Minya,2020,nile,CAPMAS,green_fodder,0.0
+Middle Egypt,2020,nile,CAPMAS,green_fodder,0.0
+Assuit,2020,nile,CAPMAS,green_fodder,0.0
+,2020,nile,CAPMAS,green_fodder,0.0
+Qena,2020,nile,CAPMAS,green_fodder,3064.0
+Luxor,2020,nile,CAPMAS,green_fodder,88.0
+Aswan,2020,nile,CAPMAS,green_fodder,0.0
+Upper Egypt,2020,nile,CAPMAS,green_fodder,3152.0
+G.total,2020,nile,CAPMAS,medical_and_aromatic,7729.0
+Cairo,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Alexandria,2020,nile,CAPMAS,medical_and_aromatic,0.0
+,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Suez,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Damietta,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Dakahlia,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Sharkia,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Qaliubiya,2020,nile,CAPMAS,medical_and_aromatic,0.0
+,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Gharbia,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Monoufia,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Behaira,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Ismailia,2020,nile,CAPMAS,medical_and_aromatic,0.0
+lower Egypt,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Giza,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Beni Sweif,2020,nile,CAPMAS,medical_and_aromatic,7673.0
+Fayoum,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Minya,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Middle Egypt,2020,nile,CAPMAS,medical_and_aromatic,7673.0
+Assuit,2020,nile,CAPMAS,medical_and_aromatic,0.0
+,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Qena,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Luxor,2020,nile,CAPMAS,medical_and_aromatic,56.0
+Aswan,2020,nile,CAPMAS,medical_and_aromatic,0.0
+Upper Egypt,2020,nile,CAPMAS,medical_and_aromatic,56.0
+G.total,2020,nile,CAPMAS,sunflower,75.0
+Cairo,2020,nile,CAPMAS,sunflower,0.0
+Alexandria,2020,nile,CAPMAS,sunflower,0.0
+,2020,nile,CAPMAS,sunflower,0.0
+Suez,2020,nile,CAPMAS,sunflower,0.0
+Damietta,2020,nile,CAPMAS,sunflower,0.0
+Dakahlia,2020,nile,CAPMAS,sunflower,0.0
+Sharkia,2020,nile,CAPMAS,sunflower,0.0
+Qaliubiya,2020,nile,CAPMAS,sunflower,0.0
+,2020,nile,CAPMAS,sunflower,0.0
+Gharbia,2020,nile,CAPMAS,sunflower,0.0
+Monoufia,2020,nile,CAPMAS,sunflower,0.0
+Behaira,2020,nile,CAPMAS,sunflower,0.0
+Ismailia,2020,nile,CAPMAS,sunflower,0.0
+lower Egypt,2020,nile,CAPMAS,sunflower,0.0
+Giza,2020,nile,CAPMAS,sunflower,0.0
+Beni Sweif,2020,nile,CAPMAS,sunflower,75.0
+Fayoum,2020,nile,CAPMAS,sunflower,0.0
+Minya,2020,nile,CAPMAS,sunflower,0.0
+Middle Egypt,2020,nile,CAPMAS,sunflower,75.0
+Assuit,2020,nile,CAPMAS,sunflower,0.0
+,2020,nile,CAPMAS,sunflower,0.0
+Qena,2020,nile,CAPMAS,sunflower,0.0
+Luxor,2020,nile,CAPMAS,sunflower,0.0
+Aswan,2020,nile,CAPMAS,sunflower,0.0
+Upper Egypt,2020,nile,CAPMAS,sunflower,0.0
+G.total,2020,nile,CAPMAS,col_6,277.0
+Cairo,2020,nile,CAPMAS,col_6,0.0
+Alexandria,2020,nile,CAPMAS,col_6,0.0
+,2020,nile,CAPMAS,col_6,0.0
+Suez,2020,nile,CAPMAS,col_6,0.0
+Damietta,2020,nile,CAPMAS,col_6,0.0
+Dakahlia,2020,nile,CAPMAS,col_6,0.0
+Sharkia,2020,nile,CAPMAS,col_6,0.0
+Qaliubiya,2020,nile,CAPMAS,col_6,0.0
+,2020,nile,CAPMAS,col_6,0.0
+Gharbia,2020,nile,CAPMAS,col_6,0.0
+Monoufia,2020,nile,CAPMAS,col_6,0.0
+Behaira,2020,nile,CAPMAS,col_6,0.0
+Ismailia,2020,nile,CAPMAS,col_6,0.0
+lower Egypt,2020,nile,CAPMAS,col_6,0.0
+Giza,2020,nile,CAPMAS,col_6,0.0
+Beni Sweif,2020,nile,CAPMAS,col_6,277.0
+Fayoum,2020,nile,CAPMAS,col_6,0.0
+Minya,2020,nile,CAPMAS,col_6,0.0
+Middle Egypt,2020,nile,CAPMAS,col_6,277.0
+Assuit,2020,nile,CAPMAS,col_6,0.0
+,2020,nile,CAPMAS,col_6,0.0
+Qena,2020,nile,CAPMAS,col_6,0.0
+Luxor,2020,nile,CAPMAS,col_6,0.0
+Aswan,2020,nile,CAPMAS,col_6,0.0
+Upper Egypt,2020,nile,CAPMAS,col_6,0.0
+G.total,2020,nile,CAPMAS,sesame,4651.0
+Cairo,2020,nile,CAPMAS,sesame,0.0
+Alexandria,2020,nile,CAPMAS,sesame,0.0
+,2020,nile,CAPMAS,sesame,0.0
+Suez,2020,nile,CAPMAS,sesame,136.0
+Damietta,2020,nile,CAPMAS,sesame,0.0
+Dakahlia,2020,nile,CAPMAS,sesame,0.0
+Sharkia,2020,nile,CAPMAS,sesame,0.0
+Qaliubiya,2020,nile,CAPMAS,sesame,0.0
+,2020,nile,CAPMAS,sesame,0.0
+Gharbia,2020,nile,CAPMAS,sesame,0.0
+Monoufia,2020,nile,CAPMAS,sesame,0.0
+Behaira,2020,nile,CAPMAS,sesame,0.0
+Ismailia,2020,nile,CAPMAS,sesame,0.0
+lower Egypt,2020,nile,CAPMAS,sesame,136.0
+Giza,2020,nile,CAPMAS,sesame,0.0
+Beni Sweif,2020,nile,CAPMAS,sesame,4515.0
+Fayoum,2020,nile,CAPMAS,sesame,0.0
+Minya,2020,nile,CAPMAS,sesame,0.0
+Middle Egypt,2020,nile,CAPMAS,sesame,4515.0
+Assuit,2020,nile,CAPMAS,sesame,0.0
+,2020,nile,CAPMAS,sesame,0.0
+Qena,2020,nile,CAPMAS,sesame,0.0
+Luxor,2020,nile,CAPMAS,sesame,0.0
+Aswan,2020,nile,CAPMAS,sesame,0.0
+Upper Egypt,2020,nile,CAPMAS,sesame,0.0
+G.total,2020,nile,CAPMAS,full_grown,28160.0
+Cairo,2020,nile,CAPMAS,full_grown,0.0
+Alexandria,2020,nile,CAPMAS,full_grown,0.0
+,2020,nile,CAPMAS,full_grown,0.0
+Suez,2020,nile,CAPMAS,full_grown,0.0
+Damietta,2020,nile,CAPMAS,full_grown,0.0
+Dakahlia,2020,nile,CAPMAS,full_grown,0.0
+Sharkia,2020,nile,CAPMAS,full_grown,0.0
+Qaliubiya,2020,nile,CAPMAS,full_grown,0.0
+,2020,nile,CAPMAS,full_grown,0.0
+Gharbia,2020,nile,CAPMAS,full_grown,0.0
+Monoufia,2020,nile,CAPMAS,full_grown,0.0
+Behaira,2020,nile,CAPMAS,full_grown,0.0
+Ismailia,2020,nile,CAPMAS,full_grown,0.0
+lower Egypt,2020,nile,CAPMAS,full_grown,0.0
+Giza,2020,nile,CAPMAS,full_grown,0.0
+Beni Sweif,2020,nile,CAPMAS,full_grown,0.0
+Fayoum,2020,nile,CAPMAS,full_grown,0.0
+Minya,2020,nile,CAPMAS,full_grown,24474.0
+Middle Egypt,2020,nile,CAPMAS,full_grown,24474.0
+Assuit,2020,nile,CAPMAS,full_grown,3686.0
+,2020,nile,CAPMAS,full_grown,0.0
+Qena,2020,nile,CAPMAS,full_grown,0.0
+Luxor,2020,nile,CAPMAS,full_grown,0.0
+Aswan,2020,nile,CAPMAS,full_grown,0.0
+Upper Egypt,2020,nile,CAPMAS,full_grown,3686.0
+G.total,2020,nile,CAPMAS,maize,3401.0
+Cairo,2020,nile,CAPMAS,maize,0.0
+Alexandria,2020,nile,CAPMAS,maize,0.0
+,2020,nile,CAPMAS,maize,0.0
+Suez,2020,nile,CAPMAS,maize,0.0
+Damietta,2020,nile,CAPMAS,maize,0.0
+Dakahlia,2020,nile,CAPMAS,maize,0.0
+Sharkia,2020,nile,CAPMAS,maize,0.0
+Qaliubiya,2020,nile,CAPMAS,maize,0.0
+,2020,nile,CAPMAS,maize,0.0
+Gharbia,2020,nile,CAPMAS,maize,0.0
+Monoufia,2020,nile,CAPMAS,maize,0.0
+Behaira,2020,nile,CAPMAS,maize,0.0
+Ismailia,2020,nile,CAPMAS,maize,0.0
+lower Egypt,2020,nile,CAPMAS,maize,0.0
+Giza,2020,nile,CAPMAS,maize,0.0
+Beni Sweif,2020,nile,CAPMAS,maize,2676.0
+Fayoum,2020,nile,CAPMAS,maize,0.0
+Minya,2020,nile,CAPMAS,maize,0.0
+Middle Egypt,2020,nile,CAPMAS,maize,2676.0
+Assuit,2020,nile,CAPMAS,maize,0.0
+,2020,nile,CAPMAS,maize,0.0
+Qena,2020,nile,CAPMAS,maize,471.0
+Luxor,2020,nile,CAPMAS,maize,254.0
+Aswan,2020,nile,CAPMAS,maize,0.0
+Upper Egypt,2020,nile,CAPMAS,maize,725.0
+G.total,2020,nile,CAPMAS,sorghum,264748.0
+Cairo,2020,nile,CAPMAS,sorghum,0.0
+Alexandria,2020,nile,CAPMAS,sorghum,2551.0
+,2020,nile,CAPMAS,sorghum,0.0
+Suez,2020,nile,CAPMAS,sorghum,1060.0
+Damietta,2020,nile,CAPMAS,sorghum,0.0
+Dakahlia,2020,nile,CAPMAS,sorghum,84431.0
+Sharkia,2020,nile,CAPMAS,sorghum,640.0
+Qaliubiya,2020,nile,CAPMAS,sorghum,0.0
+,2020,nile,CAPMAS,sorghum,0.0
+Gharbia,2020,nile,CAPMAS,sorghum,4158.0
+Monoufia,2020,nile,CAPMAS,sorghum,0.0
+Behaira,2020,nile,CAPMAS,sorghum,22557.0
+Ismailia,2020,nile,CAPMAS,sorghum,0.0
+lower Egypt,2020,nile,CAPMAS,sorghum,115397.0
+Giza,2020,nile,CAPMAS,sorghum,1498.0
+Beni Sweif,2020,nile,CAPMAS,sorghum,95410.0
+Fayoum,2020,nile,CAPMAS,sorghum,27331.0
+Minya,2020,nile,CAPMAS,sorghum,0.0
+Middle Egypt,2020,nile,CAPMAS,sorghum,124239.0
+Assuit,2020,nile,CAPMAS,sorghum,0.0
+,2020,nile,CAPMAS,sorghum,0.0
+Qena,2020,nile,CAPMAS,sorghum,20734.0
+Luxor,2020,nile,CAPMAS,sorghum,4378.0
+Aswan,2020,nile,CAPMAS,sorghum,0.0
+Upper Egypt,2020,nile,CAPMAS,sorghum,25112.0

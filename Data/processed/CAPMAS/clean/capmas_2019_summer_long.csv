@@ -1,0 +1,391 @@
+﻿governorate,year,season,source,crop,water_m3
+G.Total,2019,summer,CAPMAS,g.total,23532589.0
+Cairo,2019,summer,CAPMAS,g.total,1683.0
+Alexandria,2019,summer,CAPMAS,g.total,231986.0
+Port Said,2019,summer,CAPMAS,g.total,232349.0
+Suez,2019,summer,CAPMAS,g.total,30892.0
+Damietta,2019,summer,CAPMAS,g.total,398279.0
+Dakahlia,2019,summer,CAPMAS,g.total,2539445.0
+Sharkia,2019,summer,CAPMAS,g.total,2662031.0
+Qaliubiya,2019,summer,CAPMAS,g.total,374041.0
+Kafr El Sheikh,2019,summer,CAPMAS,g.total,2274534.0
+Gharbia,2019,summer,CAPMAS,g.total,932546.0
+Monoufia,2019,summer,CAPMAS,g.total,703302.0
+Behaira,2019,summer,CAPMAS,g.total,2530573.0
+Ismailia,2019,summer,CAPMAS,g.total,225280.0
+lower Egypt,2019,summer,CAPMAS,g.total,13136941.0
+Giza,2019,summer,CAPMAS,g.total,443581.0
+Beni Sweif,2019,summer,CAPMAS,g.total,911139.0
+Fayoum,2019,summer,CAPMAS,g.total,1357196.0
+Minya,2019,summer,CAPMAS,g.total,1844282.0
+Middle Egypt,2019,summer,CAPMAS,g.total,4556198.0
+Assuit,2019,summer,CAPMAS,g.total,1335529.0
+Sohag,2019,summer,CAPMAS,g.total,1367334.0
+Qena,2019,summer,CAPMAS,g.total,1602518.0
+Luxor,2019,summer,CAPMAS,g.total,719412.0
+Aswan,2019,summer,CAPMAS,g.total,814657.0
+Upper Egypt,2019,summer,CAPMAS,g.total,5839450.0
+G.Total,2019,summer,CAPMAS,vegetables,1382979.0
+Cairo,2019,summer,CAPMAS,vegetables,283.0
+Alexandria,2019,summer,CAPMAS,vegetables,119088.0
+Port Said,2019,summer,CAPMAS,vegetables,1508.0
+Suez,2019,summer,CAPMAS,vegetables,7390.0
+Damietta,2019,summer,CAPMAS,vegetables,36871.0
+Dakahlia,2019,summer,CAPMAS,vegetables,69211.0
+Sharkia,2019,summer,CAPMAS,vegetables,114601.0
+Qaliubiya,2019,summer,CAPMAS,vegetables,32558.0
+Kafr El Sheikh,2019,summer,CAPMAS,vegetables,102966.0
+Gharbia,2019,summer,CAPMAS,vegetables,71179.0
+Monoufia,2019,summer,CAPMAS,vegetables,81961.0
+Behaira,2019,summer,CAPMAS,vegetables,297022.0
+Ismailia,2019,summer,CAPMAS,vegetables,38002.0
+lower Egypt,2019,summer,CAPMAS,vegetables,972640.0
+Giza,2019,summer,CAPMAS,vegetables,131796.0
+Beni Sweif,2019,summer,CAPMAS,vegetables,17562.0
+Fayoum,2019,summer,CAPMAS,vegetables,64181.0
+Minya,2019,summer,CAPMAS,vegetables,120728.0
+Middle Egypt,2019,summer,CAPMAS,vegetables,334267.0
+Assuit,2019,summer,CAPMAS,vegetables,21534.0
+Sohag,2019,summer,CAPMAS,vegetables,11911.0
+Qena,2019,summer,CAPMAS,vegetables,9693.0
+Luxor,2019,summer,CAPMAS,vegetables,14587.0
+Aswan,2019,summer,CAPMAS,vegetables,18347.0
+Upper Egypt,2019,summer,CAPMAS,vegetables,76072.0
+G.Total,2019,summer,CAPMAS,medical_and_aromatic,82143.0
+Cairo,2019,summer,CAPMAS,medical_and_aromatic,203.0
+Alexandria,2019,summer,CAPMAS,medical_and_aromatic,346.0
+Port Said,2019,summer,CAPMAS,medical_and_aromatic,24.0
+Suez,2019,summer,CAPMAS,medical_and_aromatic,28.0
+Damietta,2019,summer,CAPMAS,medical_and_aromatic,0.0
+Dakahlia,2019,summer,CAPMAS,medical_and_aromatic,416.0
+Sharkia,2019,summer,CAPMAS,medical_and_aromatic,430.0
+Qaliubiya,2019,summer,CAPMAS,medical_and_aromatic,1415.0
+Kafr El Sheikh,2019,summer,CAPMAS,medical_and_aromatic,178.0
+Gharbia,2019,summer,CAPMAS,medical_and_aromatic,2662.0
+Monoufia,2019,summer,CAPMAS,medical_and_aromatic,0.0
+Behaira,2019,summer,CAPMAS,medical_and_aromatic,4270.0
+Ismailia,2019,summer,CAPMAS,medical_and_aromatic,807.0
+lower Egypt,2019,summer,CAPMAS,medical_and_aromatic,10779.0
+Giza,2019,summer,CAPMAS,medical_and_aromatic,825.0
+Beni Sweif,2019,summer,CAPMAS,medical_and_aromatic,23573.0
+Fayoum,2019,summer,CAPMAS,medical_and_aromatic,15729.0
+Minya,2019,summer,CAPMAS,medical_and_aromatic,5784.0
+Middle Egypt,2019,summer,CAPMAS,medical_and_aromatic,45911.0
+Assuit,2019,summer,CAPMAS,medical_and_aromatic,21078.0
+Sohag,2019,summer,CAPMAS,medical_and_aromatic,0.0
+Qena,2019,summer,CAPMAS,medical_and_aromatic,249.0
+Luxor,2019,summer,CAPMAS,medical_and_aromatic,408.0
+Aswan,2019,summer,CAPMAS,medical_and_aromatic,3718.0
+Upper Egypt,2019,summer,CAPMAS,medical_and_aromatic,25453.0
+G.Total,2019,summer,CAPMAS,green,729142.0
+Cairo,2019,summer,CAPMAS,green,843.0
+Alexandria,2019,summer,CAPMAS,green,2487.0
+Port Said,2019,summer,CAPMAS,green,37381.0
+Suez,2019,summer,CAPMAS,green,5757.0
+Damietta,2019,summer,CAPMAS,green,27567.0
+Dakahlia,2019,summer,CAPMAS,green,52354.0
+Sharkia,2019,summer,CAPMAS,green,136221.0
+Qaliubiya,2019,summer,CAPMAS,green,50661.0
+Kafr El Sheikh,2019,summer,CAPMAS,green,727.0
+Gharbia,2019,summer,CAPMAS,green,12686.0
+Monoufia,2019,summer,CAPMAS,green,2078.0
+Behaira,2019,summer,CAPMAS,green,52272.0
+Ismailia,2019,summer,CAPMAS,green,13144.0
+lower Egypt,2019,summer,CAPMAS,green,394178.0
+Giza,2019,summer,CAPMAS,green,53543.0
+Beni Sweif,2019,summer,CAPMAS,green,136370.0
+Fayoum,2019,summer,CAPMAS,green,2473.0
+Minya,2019,summer,CAPMAS,green,0.0
+Middle Egypt,2019,summer,CAPMAS,green,192386.0
+Assuit,2019,summer,CAPMAS,green,36232.0
+Sohag,2019,summer,CAPMAS,green,76805.0
+Qena,2019,summer,CAPMAS,green,12772.0
+Luxor,2019,summer,CAPMAS,green,10491.0
+Aswan,2019,summer,CAPMAS,green,6278.0
+Upper Egypt,2019,summer,CAPMAS,green,142578.0
+G.Total,2019,summer,CAPMAS,alfalfa_crop,23439.0
+Cairo,2019,summer,CAPMAS,alfalfa_crop,0.0
+Alexandria,2019,summer,CAPMAS,alfalfa_crop,0.0
+Port Said,2019,summer,CAPMAS,alfalfa_crop,0.0
+Suez,2019,summer,CAPMAS,alfalfa_crop,370.0
+Damietta,2019,summer,CAPMAS,alfalfa_crop,10.0
+Dakahlia,2019,summer,CAPMAS,alfalfa_crop,0.0
+Sharkia,2019,summer,CAPMAS,alfalfa_crop,3394.0
+Qaliubiya,2019,summer,CAPMAS,alfalfa_crop,0.0
+Kafr El Sheikh,2019,summer,CAPMAS,alfalfa_crop,1293.0
+Gharbia,2019,summer,CAPMAS,alfalfa_crop,0.0
+Monoufia,2019,summer,CAPMAS,alfalfa_crop,0.0
+Behaira,2019,summer,CAPMAS,alfalfa_crop,1053.0
+Ismailia,2019,summer,CAPMAS,alfalfa_crop,131.0
+lower Egypt,2019,summer,CAPMAS,alfalfa_crop,6251.0
+Giza,2019,summer,CAPMAS,alfalfa_crop,4069.0
+Beni Sweif,2019,summer,CAPMAS,alfalfa_crop,0.0
+Fayoum,2019,summer,CAPMAS,alfalfa_crop,0.0
+Minya,2019,summer,CAPMAS,alfalfa_crop,2460.0
+Middle Egypt,2019,summer,CAPMAS,alfalfa_crop,6529.0
+Assuit,2019,summer,CAPMAS,alfalfa_crop,689.0
+Sohag,2019,summer,CAPMAS,alfalfa_crop,24.0
+Qena,2019,summer,CAPMAS,alfalfa_crop,1313.0
+Luxor,2019,summer,CAPMAS,alfalfa_crop,6699.0
+Aswan,2019,summer,CAPMAS,alfalfa_crop,1934.0
+Upper Egypt,2019,summer,CAPMAS,alfalfa_crop,10659.0
+G.Total,2019,summer,CAPMAS,sunflower,24767.0
+Cairo,2019,summer,CAPMAS,sunflower,0.0
+Alexandria,2019,summer,CAPMAS,sunflower,392.0
+Port Said,2019,summer,CAPMAS,sunflower,0.0
+Suez,2019,summer,CAPMAS,sunflower,0.0
+Damietta,2019,summer,CAPMAS,sunflower,0.0
+Dakahlia,2019,summer,CAPMAS,sunflower,0.0
+Sharkia,2019,summer,CAPMAS,sunflower,2138.0
+Qaliubiya,2019,summer,CAPMAS,sunflower,0.0
+Kafr El Sheikh,2019,summer,CAPMAS,sunflower,0.0
+Gharbia,2019,summer,CAPMAS,sunflower,0.0
+Monoufia,2019,summer,CAPMAS,sunflower,0.0
+Behaira,2019,summer,CAPMAS,sunflower,3670.0
+Ismailia,2019,summer,CAPMAS,sunflower,0.0
+lower Egypt,2019,summer,CAPMAS,sunflower,6200.0
+Giza,2019,summer,CAPMAS,sunflower,968.0
+Beni Sweif,2019,summer,CAPMAS,sunflower,1445.0
+Fayoum,2019,summer,CAPMAS,sunflower,11958.0
+Minya,2019,summer,CAPMAS,sunflower,4026.0
+Middle Egypt,2019,summer,CAPMAS,sunflower,18397.0
+Assuit,2019,summer,CAPMAS,sunflower,166.0
+Sohag,2019,summer,CAPMAS,sunflower,4.0
+Qena,2019,summer,CAPMAS,sunflower,0.0
+Luxor,2019,summer,CAPMAS,sunflower,0.0
+Aswan,2019,summer,CAPMAS,sunflower,0.0
+Upper Egypt,2019,summer,CAPMAS,sunflower,170.0
+G.Total,2019,summer,CAPMAS,sesame,157018.0
+Cairo,2019,summer,CAPMAS,sesame,0.0
+Alexandria,2019,summer,CAPMAS,sesame,1527.0
+Port Said,2019,summer,CAPMAS,sesame,4957.0
+Suez,2019,summer,CAPMAS,sesame,884.0
+Damietta,2019,summer,CAPMAS,sesame,0.0
+Dakahlia,2019,summer,CAPMAS,sesame,408.0
+Sharkia,2019,summer,CAPMAS,sesame,31850.0
+Qaliubiya,2019,summer,CAPMAS,sesame,9.0
+Kafr El Sheikh,2019,summer,CAPMAS,sesame,929.0
+Gharbia,2019,summer,CAPMAS,sesame,1350.0
+Monoufia,2019,summer,CAPMAS,sesame,0.0
+Behaira,2019,summer,CAPMAS,sesame,40671.0
+Ismailia,2019,summer,CAPMAS,sesame,6079.0
+lower Egypt,2019,summer,CAPMAS,sesame,88664.0
+Giza,2019,summer,CAPMAS,sesame,10353.0
+Beni Sweif,2019,summer,CAPMAS,sesame,11821.0
+Fayoum,2019,summer,CAPMAS,sesame,15975.0
+Minya,2019,summer,CAPMAS,sesame,18661.0
+Middle Egypt,2019,summer,CAPMAS,sesame,56810.0
+Assuit,2019,summer,CAPMAS,sesame,1964.0
+Sohag,2019,summer,CAPMAS,sesame,4048.0
+Qena,2019,summer,CAPMAS,sesame,2198.0
+Luxor,2019,summer,CAPMAS,sesame,597.0
+Aswan,2019,summer,CAPMAS,sesame,2737.0
+Upper Egypt,2019,summer,CAPMAS,sesame,11544.0
+G.Total,2019,summer,CAPMAS,soybean,137548.0
+Cairo,2019,summer,CAPMAS,soybean,0.0
+Alexandria,2019,summer,CAPMAS,soybean,0.0
+Port Said,2019,summer,CAPMAS,soybean,0.0
+Suez,2019,summer,CAPMAS,soybean,0.0
+Damietta,2019,summer,CAPMAS,soybean,0.0
+Dakahlia,2019,summer,CAPMAS,soybean,3822.0
+Sharkia,2019,summer,CAPMAS,soybean,763.0
+Qaliubiya,2019,summer,CAPMAS,soybean,73.0
+Kafr El Sheikh,2019,summer,CAPMAS,soybean,33.0
+Gharbia,2019,summer,CAPMAS,soybean,25.0
+Monoufia,2019,summer,CAPMAS,soybean,11.0
+Behaira,2019,summer,CAPMAS,soybean,22.0
+Ismailia,2019,summer,CAPMAS,soybean,0.0
+lower Egypt,2019,summer,CAPMAS,soybean,4749.0
+Giza,2019,summer,CAPMAS,soybean,0.0
+Beni Sweif,2019,summer,CAPMAS,soybean,16828.0
+Fayoum,2019,summer,CAPMAS,soybean,105243.0
+Minya,2019,summer,CAPMAS,soybean,0.0
+Middle Egypt,2019,summer,CAPMAS,soybean,122071.0
+Assuit,2019,summer,CAPMAS,soybean,9453.0
+Sohag,2019,summer,CAPMAS,soybean,1246.0
+Qena,2019,summer,CAPMAS,soybean,0.0
+Luxor,2019,summer,CAPMAS,soybean,29.0
+Aswan,2019,summer,CAPMAS,soybean,0.0
+Upper Egypt,2019,summer,CAPMAS,soybean,10728.0
+G.Total,2019,summer,CAPMAS,peanuts,117964.0
+Cairo,2019,summer,CAPMAS,peanuts,0.0
+Alexandria,2019,summer,CAPMAS,peanuts,0.0
+Port Said,2019,summer,CAPMAS,peanuts,0.0
+Suez,2019,summer,CAPMAS,peanuts,0.0
+Damietta,2019,summer,CAPMAS,peanuts,0.0
+Dakahlia,2019,summer,CAPMAS,peanuts,0.0
+Sharkia,2019,summer,CAPMAS,peanuts,53300.0
+Qaliubiya,2019,summer,CAPMAS,peanuts,879.0
+Kafr El Sheikh,2019,summer,CAPMAS,peanuts,314.0
+Gharbia,2019,summer,CAPMAS,peanuts,110.0
+Monoufia,2019,summer,CAPMAS,peanuts,989.0
+Behaira,2019,summer,CAPMAS,peanuts,19179.0
+Ismailia,2019,summer,CAPMAS,peanuts,16954.0
+lower Egypt,2019,summer,CAPMAS,peanuts,91725.0
+Giza,2019,summer,CAPMAS,peanuts,4366.0
+Beni Sweif,2019,summer,CAPMAS,peanuts,281.0
+Fayoum,2019,summer,CAPMAS,peanuts,2329.0
+Minya,2019,summer,CAPMAS,peanuts,14259.0
+Middle Egypt,2019,summer,CAPMAS,peanuts,21235.0
+Assuit,2019,summer,CAPMAS,peanuts,1541.0
+Sohag,2019,summer,CAPMAS,peanuts,2635.0
+Qena,2019,summer,CAPMAS,peanuts,12.0
+Luxor,2019,summer,CAPMAS,peanuts,16.0
+Aswan,2019,summer,CAPMAS,peanuts,800.0
+Upper Egypt,2019,summer,CAPMAS,peanuts,5004.0
+G.Total,2019,summer,CAPMAS,fully_grown,10668.0
+Cairo,2019,summer,CAPMAS,fully_grown,0.0
+Alexandria,2019,summer,CAPMAS,fully_grown,0.0
+Port Said,2019,summer,CAPMAS,fully_grown,0.0
+Suez,2019,summer,CAPMAS,fully_grown,0.0
+Damietta,2019,summer,CAPMAS,fully_grown,176.0
+Dakahlia,2019,summer,CAPMAS,fully_grown,310.0
+Sharkia,2019,summer,CAPMAS,fully_grown,0.0
+Qaliubiya,2019,summer,CAPMAS,fully_grown,0.0
+Kafr El Sheikh,2019,summer,CAPMAS,fully_grown,0.0
+Gharbia,2019,summer,CAPMAS,fully_grown,0.0
+Monoufia,2019,summer,CAPMAS,fully_grown,256.0
+Behaira,2019,summer,CAPMAS,fully_grown,955.0
+Ismailia,2019,summer,CAPMAS,fully_grown,11.0
+lower Egypt,2019,summer,CAPMAS,fully_grown,1708.0
+Giza,2019,summer,CAPMAS,fully_grown,8960.0
+Beni Sweif,2019,summer,CAPMAS,fully_grown,0.0
+Fayoum,2019,summer,CAPMAS,fully_grown,0.0
+Minya,2019,summer,CAPMAS,fully_grown,0.0
+Middle Egypt,2019,summer,CAPMAS,fully_grown,8960.0
+Assuit,2019,summer,CAPMAS,fully_grown,0.0
+Sohag,2019,summer,CAPMAS,fully_grown,0.0
+Qena,2019,summer,CAPMAS,fully_grown,0.0
+Luxor,2019,summer,CAPMAS,fully_grown,0.0
+Aswan,2019,summer,CAPMAS,fully_grown,0.0
+Upper Egypt,2019,summer,CAPMAS,fully_grown,0.0
+G.Total,2019,summer,CAPMAS,rice,7987679.0
+Cairo,2019,summer,CAPMAS,rice,0.0
+Alexandria,2019,summer,CAPMAS,rice,8735.0
+Port Said,2019,summer,CAPMAS,rice,147417.0
+Suez,2019,summer,CAPMAS,rice,1344.0
+Damietta,2019,summer,CAPMAS,rice,313249.0
+Dakahlia,2019,summer,CAPMAS,rice,2100796.0
+Sharkia,2019,summer,CAPMAS,rice,1650996.0
+Qaliubiya,2019,summer,CAPMAS,rice,45926.0
+Kafr El Sheikh,2019,summer,CAPMAS,rice,1719855.0
+Gharbia,2019,summer,CAPMAS,rice,653098.0
+Monoufia,2019,summer,CAPMAS,rice,138.0
+Behaira,2019,summer,CAPMAS,rice,1260100.0
+Ismailia,2019,summer,CAPMAS,rice,38863.0
+lower Egypt,2019,summer,CAPMAS,rice,7940517.0
+Giza,2019,summer,CAPMAS,rice,0.0
+Beni Sweif,2019,summer,CAPMAS,rice,20165.0
+Fayoum,2019,summer,CAPMAS,rice,26935.0
+Minya,2019,summer,CAPMAS,rice,0.0
+Middle Egypt,2019,summer,CAPMAS,rice,47100.0
+Assuit,2019,summer,CAPMAS,rice,62.0
+Sohag,2019,summer,CAPMAS,rice,0.0
+Qena,2019,summer,CAPMAS,rice,0.0
+Luxor,2019,summer,CAPMAS,rice,0.0
+Aswan,2019,summer,CAPMAS,rice,0.0
+Upper Egypt,2019,summer,CAPMAS,rice,62.0
+G.Total,2019,summer,CAPMAS,sorghum,1418289.0
+Cairo,2019,summer,CAPMAS,sorghum,0.0
+Alexandria,2019,summer,CAPMAS,sorghum,0.0
+Port Said,2019,summer,CAPMAS,sorghum,0.0
+Suez,2019,summer,CAPMAS,sorghum,0.0
+Damietta,2019,summer,CAPMAS,sorghum,0.0
+Dakahlia,2019,summer,CAPMAS,sorghum,0.0
+Sharkia,2019,summer,CAPMAS,sorghum,0.0
+Qaliubiya,2019,summer,CAPMAS,sorghum,0.0
+Kafr El Sheikh,2019,summer,CAPMAS,sorghum,0.0
+Gharbia,2019,summer,CAPMAS,sorghum,0.0
+Monoufia,2019,summer,CAPMAS,sorghum,0.0
+Behaira,2019,summer,CAPMAS,sorghum,0.0
+Ismailia,2019,summer,CAPMAS,sorghum,0.0
+lower Egypt,2019,summer,CAPMAS,sorghum,0.0
+Giza,2019,summer,CAPMAS,sorghum,2501.0
+Beni Sweif,2019,summer,CAPMAS,sorghum,18764.0
+Fayoum,2019,summer,CAPMAS,sorghum,540390.0
+Minya,2019,summer,CAPMAS,sorghum,59907.0
+Middle Egypt,2019,summer,CAPMAS,sorghum,621562.0
+Assuit,2019,summer,CAPMAS,sorghum,241046.0
+Sohag,2019,summer,CAPMAS,sorghum,383600.0
+Qena,2019,summer,CAPMAS,sorghum,148879.0
+Luxor,2019,summer,CAPMAS,sorghum,8785.0
+Aswan,2019,summer,CAPMAS,sorghum,14417.0
+Upper Egypt,2019,summer,CAPMAS,sorghum,796727.0
+G.Total,2019,summer,CAPMAS,maize,7783842.0
+Cairo,2019,summer,CAPMAS,maize,282.0
+Alexandria,2019,summer,CAPMAS,maize,95945.0
+Port Said,2019,summer,CAPMAS,maize,34967.0
+Suez,2019,summer,CAPMAS,maize,15103.0
+Damietta,2019,summer,CAPMAS,maize,3888.0
+Dakahlia,2019,summer,CAPMAS,maize,242308.0
+Sharkia,2019,summer,CAPMAS,maize,610764.0
+Qaliubiya,2019,summer,CAPMAS,maize,240588.0
+Kafr El Sheikh,2019,summer,CAPMAS,maize,281426.0
+Gharbia,2019,summer,CAPMAS,maize,162890.0
+Monoufia,2019,summer,CAPMAS,maize,614143.0
+Behaira,2019,summer,CAPMAS,maize,762285.0
+Ismailia,2019,summer,CAPMAS,maize,110687.0
+lower Egypt,2019,summer,CAPMAS,maize,3175276.0
+Giza,2019,summer,CAPMAS,maize,207184.0
+Beni Sweif,2019,summer,CAPMAS,maize,625150.0
+Fayoum,2019,summer,CAPMAS,maize,488839.0
+Minya,2019,summer,CAPMAS,maize,1240861.0
+Middle Egypt,2019,summer,CAPMAS,maize,2562034.0
+Assuit,2019,summer,CAPMAS,maize,976918.0
+Sohag,2019,summer,CAPMAS,maize,755364.0
+Qena,2019,summer,CAPMAS,maize,164539.0
+Luxor,2019,summer,CAPMAS,maize,66115.0
+Aswan,2019,summer,CAPMAS,maize,83596.0
+Upper Egypt,2019,summer,CAPMAS,maize,2046532.0
+G.Total,2019,summer,CAPMAS,sugar,3100805.0
+Cairo,2019,summer,CAPMAS,sugar,72.0
+Alexandria,2019,summer,CAPMAS,sugar,0.0
+Port Said,2019,summer,CAPMAS,sugar,0.0
+Suez,2019,summer,CAPMAS,sugar,16.0
+Damietta,2019,summer,CAPMAS,sugar,16.0
+Dakahlia,2019,summer,CAPMAS,sugar,2145.0
+Sharkia,2019,summer,CAPMAS,sugar,256.0
+Qaliubiya,2019,summer,CAPMAS,sugar,1889.0
+Kafr El Sheikh,2019,summer,CAPMAS,sugar,921.0
+Gharbia,2019,summer,CAPMAS,sugar,0.0
+Monoufia,2019,summer,CAPMAS,sugar,0.0
+Behaira,2019,summer,CAPMAS,sugar,0.0
+Ismailia,2019,summer,CAPMAS,sugar,0.0
+lower Egypt,2019,summer,CAPMAS,sugar,5315.0
+Giza,2019,summer,CAPMAS,sugar,19016.0
+Beni Sweif,2019,summer,CAPMAS,sugar,683.0
+Fayoum,2019,summer,CAPMAS,sugar,4260.0
+Minya,2019,summer,CAPMAS,sugar,372929.0
+Middle Egypt,2019,summer,CAPMAS,sugar,396888.0
+Assuit,2019,summer,CAPMAS,sugar,11561.0
+Sohag,2019,summer,CAPMAS,sugar,129663.0
+Qena,2019,summer,CAPMAS,sugar,1262863.0
+Luxor,2019,summer,CAPMAS,sugar,611685.0
+Aswan,2019,summer,CAPMAS,sugar,682830.0
+Upper Egypt,2019,summer,CAPMAS,sugar,2698602.0
+G.Total,2019,summer,CAPMAS,cotton,576306.0
+Cairo,2019,summer,CAPMAS,cotton,0.0
+Alexandria,2019,summer,CAPMAS,cotton,3466.0
+Port Said,2019,summer,CAPMAS,cotton,6095.0
+Suez,2019,summer,CAPMAS,cotton,0.0
+Damietta,2019,summer,CAPMAS,cotton,16502.0
+Dakahlia,2019,summer,CAPMAS,cotton,67675.0
+Sharkia,2019,summer,CAPMAS,cotton,57318.0
+Qaliubiya,2019,summer,CAPMAS,cotton,43.0
+Kafr El Sheikh,2019,summer,CAPMAS,cotton,165892.0
+Gharbia,2019,summer,CAPMAS,cotton,28546.0
+Monoufia,2019,summer,CAPMAS,cotton,3726.0
+Behaira,2019,summer,CAPMAS,cotton,89074.0
+Ismailia,2019,summer,CAPMAS,cotton,602.0
+lower Egypt,2019,summer,CAPMAS,cotton,438939.0
+Giza,2019,summer,CAPMAS,cotton,0.0
+Beni Sweif,2019,summer,CAPMAS,cotton,38497.0
+Fayoum,2019,summer,CAPMAS,cotton,78884.0
+Minya,2019,summer,CAPMAS,cotton,4667.0
+Middle Egypt,2019,summer,CAPMAS,cotton,122048.0
+Assuit,2019,summer,CAPMAS,cotton,13285.0
+Sohag,2019,summer,CAPMAS,cotton,2034.0
+Qena,2019,summer,CAPMAS,cotton,0.0
+Luxor,2019,summer,CAPMAS,cotton,0.0
+Aswan,2019,summer,CAPMAS,cotton,0.0
+Upper Egypt,2019,summer,CAPMAS,cotton,15319.0

@@ -1,0 +1,25 @@
+﻿governorate,g.total_1150741,vegetables_393801,medical_and_aromatic_plants_4398,green_fodder_64837,sunflower_73,sesame_5229,soybean_65,full_grown_onions_29544,maize_7600,sorghum_645194,col_11,year,season,source
+Cairo,160.0,109.0,,51.0,,,,,,,,2016,nile,CAPMAS
+Alexandria,21569.0,16436.0,,1183.0,,,,,,3950.0,,2016,nile,CAPMAS
+Suez,3971.0,2163.0,,481.0,,,,,,1327.0,,2016,nile,CAPMAS
+Damietta,510.0,,,,,,,,,510.0,,2016,nile,CAPMAS
+Dakahlia,60815.0,6134.0,,,,,,,,54681.0,,2016,nile,CAPMAS
+Sharkia,40874.0,14463.0,,2144.0,,,,,,24267.0,,2016,nile,CAPMAS
+Qaliubiya,3808.0,3808.0,,,,,,,,,,2016,nile,CAPMAS
+Kafr El Sheikh,13384.0,,,,,,,,,13384.0,,2016,nile,CAPMAS
+Gharbia,27598.0,4981.0,,,,,,,,22617.0,,2016,nile,CAPMAS
+Monoufia,59933.0,59933.0,,,,,,,,,,2016,nile,CAPMAS
+Behaira,182049.0,29712.0,,,,,,,,152337.0,,2016,nile,CAPMAS
+Ismailia,6984.0,3557.0,,378.0,,,,,,3049.0,,2016,nile,CAPMAS
+lower Egypt,421655.0,141296.0,,4237.0,,,,,,276122.0,,2016,nile,CAPMAS
+Giza,149993.0,69116.0,,10453.0,,,,,,70424.0,,2016,nile,CAPMAS
+Beni Sweif,152809.0,7596.0,2253.0,3300.0,73.0,5191.0,65.0,,6599.0,127732.0,,2016,nile,CAPMAS
+Fayoum,182784.0,26716.0,,39180.0,,,,,,116888.0,,2016,nile,CAPMAS
+Minya,149191.0,126450.0,,636.0,,,,22105.0,,,,2016,nile,CAPMAS
+Middle Egypt,634777.0,229878.0,2253.0,53569.0,73.0,5191.0,65.0,22105.0,6599.0,315044.0,,2016,nile,CAPMAS
+Assuit,14727.0,7458.0,,,,,,7269.0,,,,2016,nile,CAPMAS
+Sohag,618.0,448.0,,,,,,170.0,,,,2016,nile,CAPMAS
+Qena,25138.0,1080.0,,5386.0,,,,,,18672.0,,2016,nile,CAPMAS
+Aswan,19856.0,4240.0,1561.0,,,38.0,,,609.0,13408.0,,2016,nile,CAPMAS
+Luxor,33970.0,9401.0,584.0,1645.0,,,,,392.0,21948.0,,2016,nile,CAPMAS
+Upper Egypt,94309.0,22627.0,2145.0,7031.0,,38.0,,7439.0,1001.0,54028.0,,2016,nile,CAPMAS
