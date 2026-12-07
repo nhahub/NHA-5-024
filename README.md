@@ -105,6 +105,8 @@ NHA-5-024/
 ├── powerbi/             # AquaAgri.pbix + dashboard screenshots
 ├── Pipelines/           # Screenshots of the ADF pipelines
 ├── docs/                # Summary, documentation, presentation, architecture diagram
+├── Data/                # Data files
+├── Data processing     # capmus_data_correction(py+data)
 └── README.md
 ```
 
